@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-06T19:04:35.176444+00:00",
+ "generated_at": "2026-12-08T00:21:32.812064+00:00",
  "papers": [
+  {
+   "id": "10.1016/j.jdeveco.2026.103984",
+   "title": "Does sharing lead to caring? The generosity effect of returning research results to participants",
+   "authors": "Duong Tien Ha My, Nguyen Thi Tam Hien, Pham Khanh Nam, Brandon J. Restrepo, Matthias Rieger",
+   "journal": "Journal of Development Economics",
+   "tier": "Development",
+   "doi": "10.1016/j.jdeveco.2026.103984",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103984",
+   "abstract": "",
+   "published": "2026-12-07T16:09:02Z",
+   "relevance": "low",
+   "topics": []
+  },
   {
    "id": "10.1016/s0022-1996(26)00149-2",
    "title": "Editorial Board",
@@ -11,6 +24,19 @@
    "url": "https://doi.org/10.1016/s0022-1996(26)00149-2",
    "abstract": "",
    "published": "2026-12-05T05:16:22Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1093/restud/rdag134",
+   "title": "Job Levels and Wages",
+   "authors": "Christian Bayer, Moritz Kuhn",
+   "journal": "Review of Economic Studies",
+   "tier": "Top-5",
+   "doi": "10.1093/restud/rdag134",
+   "url": "https://doi.org/10.1093/restud/rdag134",
+   "abstract": "Abstract Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer-employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wage differences as arising from differences in human capital utilization and offers a new perspective on observed wage differences.",
+   "published": "2026-12-04T13:04:20Z",
    "relevance": "low",
    "topics": []
   },
@@ -80,21 +106,6 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20240137",
-   "title": "Difference-in-Differences with a Continuous Treatment",
-   "authors": "Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant’Anna",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20240137",
-   "url": "https://doi.org/10.1257/aer.20240137",
-   "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "medium",
-   "topics": [
-    "因果推断方法"
-   ]
-  },
-  {
    "id": "10.1257/aer.20240699",
    "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
    "authors": "Wanchang Zhang",
@@ -106,6 +117,21 @@
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
+  },
+  {
+   "id": "10.1257/aer.20230586",
+   "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+   "authors": "Oyebola Okunogbe",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20230586",
+   "url": "https://doi.org/10.1257/aer.20230586",
+   "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
   },
   {
    "id": "10.1257/aer.20240168",
@@ -121,42 +147,27 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20250473",
-   "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
-   "authors": "Davide Cantoni",
+   "id": "10.1257/aer.2026notice",
+   "title": "Retraction of “The Long-Term Effects of Management and Technology Transfers”",
+   "authors": "",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20250473",
-   "url": "https://doi.org/10.1257/aer.20250473",
-   "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
+   "doi": "10.1257/aer.2026notice",
+   "url": "https://doi.org/10.1257/aer.2026notice",
+   "abstract": "",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
   },
   {
-   "id": "10.1257/aer.20241072",
-   "title": "Default and Interest Rate Shocks: Renegotiation Matters",
-   "authors": "Victor Almeida, Carlos Esquivel, Timothy J. Kehoe, Juan Pablo Nicolini",
+   "id": "10.1257/aer.20251956",
+   "title": "Predictably Unpredictable Inspections",
+   "authors": "Ashvin Gandhi, Andrew Olenski, Maggie Shi",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20241072",
-   "url": "https://doi.org/10.1257/aer.20241072",
-   "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "high",
-   "topics": [
-    "破产/家庭财务"
-   ]
-  },
-  {
-   "id": "10.1257/aer.116.12.i",
-   "title": "Front Matter",
-   "authors": "",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.116.12.i",
-   "url": "https://doi.org/10.1257/aer.116.12.i",
-   "abstract": "",
+   "doi": "10.1257/aer.20251956",
+   "url": "https://doi.org/10.1257/aer.20251956",
+   "abstract": "Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
@@ -188,42 +199,44 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.2026notice",
-   "title": "Retraction of “The Long-Term Effects of Management and Technology Transfers”",
-   "authors": "",
+   "id": "10.1257/aer.20240137",
+   "title": "Difference-in-Differences with a Continuous Treatment",
+   "authors": "Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant’Anna",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.2026notice",
-   "url": "https://doi.org/10.1257/aer.2026notice",
-   "abstract": "",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/aer.20230586",
-   "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
-   "authors": "Oyebola Okunogbe",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20230586",
-   "url": "https://doi.org/10.1257/aer.20230586",
-   "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+   "doi": "10.1257/aer.20240137",
+   "url": "https://doi.org/10.1257/aer.20240137",
+   "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "medium",
    "topics": [
-    "公共经济"
+    "因果推断方法"
    ]
   },
   {
-   "id": "10.1257/aer.20251956",
-   "title": "Predictably Unpredictable Inspections",
-   "authors": "Ashvin Gandhi, Andrew Olenski, Maggie Shi",
+   "id": "10.1257/aer.20241072",
+   "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+   "authors": "Victor Almeida, Carlos Esquivel, Timothy J. Kehoe, Juan Pablo Nicolini",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20251956",
-   "url": "https://doi.org/10.1257/aer.20251956",
-   "abstract": "Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)",
+   "doi": "10.1257/aer.20241072",
+   "url": "https://doi.org/10.1257/aer.20241072",
+   "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "high",
+   "topics": [
+    "破产/家庭财务"
+   ]
+  },
+  {
+   "id": "10.1257/aer.116.12.i",
+   "title": "Front Matter",
+   "authors": "",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.116.12.i",
+   "url": "https://doi.org/10.1257/aer.116.12.i",
+   "abstract": "",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
@@ -268,6 +281,19 @@
    "topics": []
   },
   {
+   "id": "10.1257/aer.20250473",
+   "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+   "authors": "Davide Cantoni",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20250473",
+   "url": "https://doi.org/10.1257/aer.20250473",
+   "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
    "id": "10.1016/j.regsciurbeco.2026.104310",
    "title": "Editorial Board",
    "authors": "",
@@ -281,19 +307,6 @@
    "topics": []
   },
   {
-   "id": "10.1016/j.jpubeco.2026.105830",
-   "title": "Ranking pension reforms",
-   "authors": "Andreas Haller",
-   "journal": "Journal of Public Economics",
-   "tier": "Public",
-   "doi": "10.1016/j.jpubeco.2026.105830",
-   "url": "https://doi.org/10.1016/j.jpubeco.2026.105830",
-   "abstract": "",
-   "published": "2026-12-01T00:00:37Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1016/j.jpubeco.2026.105827",
    "title": "Demand for privacy from the U.S. Government: Evidence from the census income question",
    "authors": "Zoë Cullen, Tom Nicholas",
@@ -301,6 +314,19 @@
    "tier": "Public",
    "doi": "10.1016/j.jpubeco.2026.105827",
    "url": "https://doi.org/10.1016/j.jpubeco.2026.105827",
+   "abstract": "",
+   "published": "2026-12-01T00:00:37Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1016/j.jpubeco.2026.105830",
+   "title": "Ranking pension reforms",
+   "authors": "Andreas Haller",
+   "journal": "Journal of Public Economics",
+   "tier": "Public",
+   "doi": "10.1016/j.jpubeco.2026.105830",
+   "url": "https://doi.org/10.1016/j.jpubeco.2026.105830",
    "abstract": "",
    "published": "2026-12-01T00:00:37Z",
    "relevance": "low",
@@ -718,19 +744,6 @@
    "topics": []
   },
   {
-   "id": "10.1086/745090",
-   "title": "Unemployment Benefits and Unemployment in the Great Recession: The Role of Equilibrium Effects",
-   "authors": "Marcus Hagedorn, Fatih Karahan, Iourii Manovskii, Kurt Mitman",
-   "journal": "Journal of Political Economy",
-   "tier": "Top-5",
-   "doi": "10.1086/745090",
-   "url": "https://doi.org/10.1086/745090",
-   "abstract": "",
-   "published": "2026-11-19T17:52:48Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1086/745092",
    "title": "Intermediate Input Prices and the Labor Share",
    "authors": "Juanma Castro-Vincenzi, Benny Kleinman",
@@ -738,6 +751,19 @@
    "tier": "Top-5",
    "doi": "10.1086/745092",
    "url": "https://doi.org/10.1086/745092",
+   "abstract": "",
+   "published": "2026-11-19T17:52:48Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1086/745090",
+   "title": "Unemployment Benefits and Unemployment in the Great Recession: The Role of Equilibrium Effects",
+   "authors": "Marcus Hagedorn, Fatih Karahan, Iourii Manovskii, Kurt Mitman",
+   "journal": "Journal of Political Economy",
+   "tier": "Top-5",
+   "doi": "10.1086/745090",
+   "url": "https://doi.org/10.1086/745090",
    "abstract": "",
    "published": "2026-11-19T17:52:48Z",
    "relevance": "low",
@@ -772,56 +798,65 @@
    ]
   },
   {
-   "id": "10.3982/ecta24250",
-   "title": "Optimal Formula Instruments",
-   "authors": "Kirill Borusyak, Peter Hull",
+   "id": "10.3982/ecta19299",
+   "title": "Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups",
+   "authors": "Mert Demirer",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta24250",
-   "url": "https://doi.org/10.3982/ecta24250",
-   "abstract": "When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "medium",
-   "topics": [
-    "公共经济"
-   ]
-  },
-  {
-   "id": "10.3982/ecta946bm",
-   "title": "Backmatter of Econometrica Vol. 94 Iss. 6",
-   "authors": "",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta946bm",
-   "url": "https://doi.org/10.3982/ecta946bm",
-   "abstract": "",
+   "doi": "10.3982/ecta19299",
+   "url": "https://doi.org/10.3982/ecta19299",
+   "abstract": "I develop a new method for estimating production functions with labor‐augmenting technology and apply it to markup estimation. The method imposes limited parametric restrictions and generalizes prior approaches that rely on the CES production function. I first extend the canonical Olley–Pakes framework assumptions to multidimensional productivity and then develop an identification strategy based on a control variable approach and first‐order conditions. I use this method to estimate output elasticities and markups in manufacturing industries in the US and four developing countries. I find that neglecting labor‐augmenting productivity underestimates capital elasticity, overestimates variable input elasticity, and overestimates markups in all countries.",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
   },
   {
-   "id": "10.3982/ecta25748",
-   "title": "Correction to ‘Dynamic Spatial General Equilibrium’ by Benny Kleinman, Ernest Liu, and Stephen Redding",
-   "authors": "Benny Kleinman, Ernest Liu, Stephen J. Redding, Tomohiro Uchiyama",
+   "id": "10.3982/ecta22079",
+   "title": "Informal Redistribution Through Work",
+   "authors": "Elisa Macchi, Jeremia Stalder",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta25748",
-   "url": "https://doi.org/10.3982/ecta25748",
-   "abstract": "",
+   "doi": "10.3982/ecta22079",
+   "url": "https://doi.org/10.3982/ecta22079",
+   "abstract": "We investigate work as informal redistribution, leveraging field experiments and firm‐level survey data from Kampala, Uganda. Employers and workers consistently choose redistribution through work over cash transfers, revealing a willingness to pay for work. By randomizing work tasks—some designed to have zero marginal product—we find that production value does not explain these choices: employers pay for zero‐value work. These patterns are also inconsistent with other relational benefits, such as social image concerns or networking. Instead, motivations are normative. Experimental evidence reveals an internalized norm for redistribution through work rooted in incentive arguments on the demand side—as employers stop requiring work only when workers have verifiable emergencies—and in reciprocity and dignity from earning on the supply side. The norm shapes both the organization and measurement of production: failing to account for redistribution through work makes firms appear significantly larger and less productive than they are.",
    "published": "2026-11-19T06:26:47Z",
-   "relevance": "medium",
-   "topics": [
-    "城市/区域"
-   ]
+   "relevance": "low",
+   "topics": []
   },
   {
-   "id": "10.3982/ecta22886",
-   "title": "Correction to ‘General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya’ by Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker",
-   "authors": "Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, Michael Walker",
+   "id": "10.3982/ecta23194",
+   "title": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
+   "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta22886",
-   "url": "https://doi.org/10.3982/ecta22886",
+   "doi": "10.3982/ecta23194",
+   "url": "https://doi.org/10.3982/ecta23194",
+   "abstract": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta21760",
+   "title": "Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri",
+   "authors": "Emilia Tjernström, Dalia Ghanem, Aleksandr Michuda, Oscar Barriga-Cabanillas, Travis J. Lybbert, Jeffrey D. Michler",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta21760",
+   "url": "https://doi.org/10.3982/ecta21760",
+   "abstract": "This paper illustrates and addresses weak identification in the correlated random coefficient (CRC) model that Suri (2011) uses to study agricultural technology adoption. Using the publicly available data set, which differs slightly from the version used in Suri (2011), we obtain different point estimates for the paper's main CRC model. To understand why these differences are as large as they are, we recast the CRC model as a more general random coefficient model in which the returns to hybrid adoption are restricted to be linear in comparative advantage. This reveals that the key structural parameter in the CRC model ( ϕ ), which governs the relationship between baseline productivity and the returns to adoption, is prone to a weak‐identification problem. We then propose a procedure to conduct weak‐identification robust inference on ϕ using test inversion. Our weak‐identification robust confidence intervals contain the original Suri (2011) point estimates, which suggests that the difference in results may be attributable to a combination of minor data differences and weak identification.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta946fm",
+   "title": "Frontmatter of Econometrica 94 Iss. 6",
+   "authors": "",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta946fm",
+   "url": "https://doi.org/10.3982/ecta946fm",
    "abstract": "",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
@@ -856,13 +891,97 @@
    "topics": []
   },
   {
-   "id": "10.3982/ecta946fm",
-   "title": "Frontmatter of Econometrica 94 Iss. 6",
+   "id": "10.3982/ecta24013",
+   "title": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
+   "authors": "Mark Aguiar, Benjamin Moll, Florian Scheuer",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta24013",
+   "url": "https://doi.org/10.3982/ecta24013",
+   "abstract": "Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
+  },
+  {
+   "id": "10.3982/ecta21141",
+   "title": "Intermediate Input Substitutability",
+   "authors": "Alessandra Peter, Cian Ruane",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta21141",
+   "url": "https://doi.org/10.3982/ecta21141",
+   "abstract": "We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta25748",
+   "title": "Correction to ‘Dynamic Spatial General Equilibrium’ by Benny Kleinman, Ernest Liu, and Stephen Redding",
+   "authors": "Benny Kleinman, Ernest Liu, Stephen J. Redding, Tomohiro Uchiyama",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta25748",
+   "url": "https://doi.org/10.3982/ecta25748",
+   "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "medium",
+   "topics": [
+    "城市/区域"
+   ]
+  },
+  {
+   "id": "10.3982/ecta24250",
+   "title": "Optimal Formula Instruments",
+   "authors": "Kirill Borusyak, Peter Hull",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta24250",
+   "url": "https://doi.org/10.3982/ecta24250",
+   "abstract": "When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
+  },
+  {
+   "id": "10.3982/ecta22886",
+   "title": "Correction to ‘General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya’ by Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker",
+   "authors": "Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, Michael Walker",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta22886",
+   "url": "https://doi.org/10.3982/ecta22886",
+   "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta22545",
+   "title": "An Exact t ‐Test",
+   "authors": "Guillaume A. Pouliot",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta22545",
+   "url": "https://doi.org/10.3982/ecta22545",
+   "abstract": "Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta946bm",
+   "title": "Backmatter of Econometrica Vol. 94 Iss. 6",
    "authors": "",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta946fm",
-   "url": "https://doi.org/10.3982/ecta946fm",
+   "doi": "10.3982/ecta946bm",
+   "url": "https://doi.org/10.3982/ecta946bm",
    "abstract": "",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
@@ -906,99 +1025,6 @@
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
-  },
-  {
-   "id": "10.3982/ecta21760",
-   "title": "Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri",
-   "authors": "Emilia Tjernström, Dalia Ghanem, Aleksandr Michuda, Oscar Barriga-Cabanillas, Travis J. Lybbert, Jeffrey D. Michler",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta21760",
-   "url": "https://doi.org/10.3982/ecta21760",
-   "abstract": "This paper illustrates and addresses weak identification in the correlated random coefficient (CRC) model that Suri (2011) uses to study agricultural technology adoption. Using the publicly available data set, which differs slightly from the version used in Suri (2011), we obtain different point estimates for the paper's main CRC model. To understand why these differences are as large as they are, we recast the CRC model as a more general random coefficient model in which the returns to hybrid adoption are restricted to be linear in comparative advantage. This reveals that the key structural parameter in the CRC model ( ϕ ), which governs the relationship between baseline productivity and the returns to adoption, is prone to a weak‐identification problem. We then propose a procedure to conduct weak‐identification robust inference on ϕ using test inversion. Our weak‐identification robust confidence intervals contain the original Suri (2011) point estimates, which suggests that the difference in results may be attributable to a combination of minor data differences and weak identification.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta23194",
-   "title": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
-   "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta23194",
-   "url": "https://doi.org/10.3982/ecta23194",
-   "abstract": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta19299",
-   "title": "Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups",
-   "authors": "Mert Demirer",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta19299",
-   "url": "https://doi.org/10.3982/ecta19299",
-   "abstract": "I develop a new method for estimating production functions with labor‐augmenting technology and apply it to markup estimation. The method imposes limited parametric restrictions and generalizes prior approaches that rely on the CES production function. I first extend the canonical Olley–Pakes framework assumptions to multidimensional productivity and then develop an identification strategy based on a control variable approach and first‐order conditions. I use this method to estimate output elasticities and markups in manufacturing industries in the US and four developing countries. I find that neglecting labor‐augmenting productivity underestimates capital elasticity, overestimates variable input elasticity, and overestimates markups in all countries.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta22079",
-   "title": "Informal Redistribution Through Work",
-   "authors": "Elisa Macchi, Jeremia Stalder",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta22079",
-   "url": "https://doi.org/10.3982/ecta22079",
-   "abstract": "We investigate work as informal redistribution, leveraging field experiments and firm‐level survey data from Kampala, Uganda. Employers and workers consistently choose redistribution through work over cash transfers, revealing a willingness to pay for work. By randomizing work tasks—some designed to have zero marginal product—we find that production value does not explain these choices: employers pay for zero‐value work. These patterns are also inconsistent with other relational benefits, such as social image concerns or networking. Instead, motivations are normative. Experimental evidence reveals an internalized norm for redistribution through work rooted in incentive arguments on the demand side—as employers stop requiring work only when workers have verifiable emergencies—and in reciprocity and dignity from earning on the supply side. The norm shapes both the organization and measurement of production: failing to account for redistribution through work makes firms appear significantly larger and less productive than they are.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta22545",
-   "title": "An Exact t ‐Test",
-   "authors": "Guillaume A. Pouliot",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta22545",
-   "url": "https://doi.org/10.3982/ecta22545",
-   "abstract": "Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta21141",
-   "title": "Intermediate Input Substitutability",
-   "authors": "Alessandra Peter, Cian Ruane",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta21141",
-   "url": "https://doi.org/10.3982/ecta21141",
-   "abstract": "We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta24013",
-   "title": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
-   "authors": "Mark Aguiar, Benjamin Moll, Florian Scheuer",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta24013",
-   "url": "https://doi.org/10.3982/ecta24013",
-   "abstract": "Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "medium",
-   "topics": [
-    "公共经济"
-   ]
   },
   {
    "id": "10.1016/s0094-1190(26)00103-8",
@@ -1437,7 +1463,7 @@
    "tier": "Top-5",
    "doi": "10.1093/restud/rdag122",
    "url": "https://doi.org/10.1093/restud/rdag122",
-   "abstract": "Abstract In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyze the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favoritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
+   "abstract": "Abstract In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyse the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favouritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
    "published": "2026-11-06T12:52:43Z",
    "relevance": "low",
    "topics": []
@@ -1605,32 +1631,19 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20240179",
-   "title": "Residential Segregation and Unequal Access to Local Public Services in India: Evidence from 1.5 Million Neighborhoods",
-   "authors": "Sam Asher, Kritarth Jha, Paul Novosad, Anjali Adukia, Brandon Tan",
+   "id": "10.1257/aer.20240766",
+   "title": "Union Bargaining Power and the Amenity-Wage Trade-Off",
+   "authors": "Lorenzo Lagos",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20240179",
-   "url": "https://doi.org/10.1257/aer.20240179",
-   "abstract": "We study residential segregation and access to public services across 1.5 million urban and rural neighborhoods in India. Muslim and Scheduled Caste segregation in India is high by global standards and only slightly lower than Black-White segregation in the United States. Within cities, public facilities and infrastructure are systematically less available in Muslim and Scheduled Caste neighborhoods. Nearly all regressive allocation is across neighborhoods within cities—at the most informal and least studied form of government. These inequalities are not visible in the aggregate data typically used for research and policy. (JEL H76, J15, O15, O17, O18, R23)",
+   "doi": "10.1257/aer.20240766",
+   "url": "https://doi.org/10.1257/aer.20240766",
+   "abstract": "This paper studies how collective bargaining affects wages and amenities. By merging collective bargaining agreements (CBAs) to linked employer-employee data in Brazil, I combine rich contracted amenities with wage information. I implement a difference-in-differences strategy that exploits a court ruling enforcing CBA continuation (i.e., ultra-activity) to estimate the effects of union bargaining power. Strengthening unions raises wages and amenities without reducing employment—increasing retention despite some labor-labor substitution. A revealed-preference approach shows that amenities account for 45 percent of total compensation gains. These findings suggest that collective bargaining can offset monopsony power, but employers retain the right-to-manage workforce composition. (JEL J31, J32, J42, J51, J52, O15)",
    "published": "2026-10-30T13:40:36Z",
    "relevance": "medium",
    "topics": [
-    "城市/区域"
+    "因果推断方法"
    ]
-  },
-  {
-   "id": "10.1257/aer.20231651",
-   "title": "Reproducible Aggregation of Sample-Split Statistics",
-   "authors": "David M. Ritzwoller, Joseph P. Romano",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20231651",
-   "url": "https://doi.org/10.1257/aer.20231651",
-   "abstract": "Statistical inference is often simplified by sample splitting. This simplification comes at the cost of the introduction of randomness not native to the data. We propose a simple procedure for sequentially aggregating statistics constructed with multiple splits of the same sample. The user specifies a bound and a nominal error rate. If the procedure is implemented twice on the same data, the nominal error rate approximates the chance that the results differ by more than the bound. We illustrate the application of the procedure to several widely applied econometric methods. (JEL C20, C30, C52)",
-   "published": "2026-10-30T13:40:36Z",
-   "relevance": "low",
-   "topics": []
   },
   {
    "id": "10.1257/aer.20241027",
@@ -1648,36 +1661,6 @@
    ]
   },
   {
-   "id": "10.1257/aer.20250081",
-   "title": "The Causal Effects of Global Supply Chain Disruptions on Macroeconomic Outcomes: Evidence and Theory",
-   "authors": "Xiwen Bai, Jesús Fernández-Villaverde, Yiliang Li, Francesco Zanetti",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20250081",
-   "url": "https://doi.org/10.1257/aer.20250081",
-   "abstract": "We study the causal effects of global supply chain disruptions by constructing a new index of real-time port congestion using Automatic Identification System data from container ships and a spatial clustering algorithm. We develop a model with search frictions between producers and retailers that links upstream production slack to downstream supply shortages and captures output and price responses to supply chain shocks. The co-movements of output, prices, spare capacity, and market tightness provide novel identification restrictions. We find that demand and supply shocks drove US disinflation in 2020, while the inflation surge in 2021 was driven mainly by supply chain shocks. (JEL C43, E31, F14, F23, L14, L92)",
-   "published": "2026-10-30T13:40:36Z",
-   "relevance": "medium",
-   "topics": [
-    "城市/区域"
-   ]
-  },
-  {
-   "id": "10.1257/aer.20240766",
-   "title": "Union Bargaining Power and the Amenity-Wage Trade-Off",
-   "authors": "Lorenzo Lagos",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20240766",
-   "url": "https://doi.org/10.1257/aer.20240766",
-   "abstract": "This paper studies how collective bargaining affects wages and amenities. By merging collective bargaining agreements (CBAs) to linked employer-employee data in Brazil, I combine rich contracted amenities with wage information. I implement a difference-in-differences strategy that exploits a court ruling enforcing CBA continuation (i.e., ultra-activity) to estimate the effects of union bargaining power. Strengthening unions raises wages and amenities without reducing employment—increasing retention despite some labor-labor substitution. A revealed-preference approach shows that amenities account for 45 percent of total compensation gains. These findings suggest that collective bargaining can offset monopsony power, but employers retain the right-to-manage workforce composition. (JEL J31, J32, J42, J51, J52, O15)",
-   "published": "2026-10-30T13:40:36Z",
-   "relevance": "medium",
-   "topics": [
-    "因果推断方法"
-   ]
-  },
-  {
    "id": "10.1257/aer.20250051",
    "title": "The Inflation Attention Threshold and Inflation Surges",
    "authors": "Oliver Pfäuti",
@@ -1691,40 +1674,14 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20240666",
-   "title": "Durables and the Marginal Propensity to Spend",
-   "authors": "Nathan Zorzi, Martin Beraja",
+   "id": "10.1257/aer.20241561",
+   "title": "Inequality and Racial Backlash: Evidence from the Reconstruction Era and the Freedmen's Bureau",
+   "authors": "Eric Chyn, Kareem Haggag, Bryan A. Stuart",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20240666",
-   "url": "https://doi.org/10.1257/aer.20240666",
-   "abstract": "Durables represent a large share of households' marginal propensity to spend (MPX). We develop a quantitative model of spending that takes durables into account and matches a rich set of empirical regularities simultaneously. Scaling the response of nondurables provides a poor approximation of the MPX on durables when it comes to its distribution in the population, its persistence over time, and its cyclicality. As an application, we study how the MPX varies with the size of stimulus checks and find that it declines more slowly compared to a model of purely nondurable spending. (JEL D11, E21, E32, E62, G51)",
-   "published": "2026-10-30T13:40:36Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/aer.20230448",
-   "title": "The Unequal Economic Consequences of Carbon Pricing",
-   "authors": "Diego R. Känzig",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20230448",
-   "url": "https://doi.org/10.1257/aer.20230448",
-   "abstract": "This paper studies the economic impacts of carbon pricing. Exploiting institutional features of the European carbon market and high-frequency data, I identify carbon policy shocks and trace their dynamic effects. A restrictive carbon policy shock raises energy prices, reduces emissions, spurs green innovation, but decreases economic activity—disproportionately burdening poorer households. Not only are the poor more affected because of their higher energy spending, but they also experience larger income losses. These indirect, general equilibrium effects via income and employment play an important role in the transmission of carbon pricing policies, accounting for about two-thirds of the aggregate consumption response. (JEL E23, E24, O44, Q41, Q54, Q55, Q58)",
-   "published": "2026-10-30T13:40:36Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/aer.20231684",
-   "title": "The Returns to Government R&D: Evidence from US Appropriations Shocks",
-   "authors": "Andrew J. Fieldhouse, Karel Mertens",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20231684",
-   "url": "https://doi.org/10.1257/aer.20231684",
-   "abstract": "Based on a narrative classification of all significant postwar changes in R&D appropriations for five major federal agencies, we find that an increase in nondefense R&D appropriations leads to increases in various measures of innovative activity and higher business-sector productivity in the long run. We structurally estimate the production function elasticity of nondefense government R&D capital using the SP-IV methodology of Lewis and Mertens (2024) and obtain implied returns of 140 to 210 percent over the postwar period. The estimates indicate that government-funded R&D accounts for one-fifth of business-sector TFP growth since WWII and imply substantial underfunding of nondefense R&D. (JEL D24, E23, H50, O31, O33, O38)",
+   "doi": "10.1257/aer.20241561",
+   "url": "https://doi.org/10.1257/aer.20241561",
+   "abstract": "How do majority groups respond to narrowing inequality in racially polarized environments? We study this by examining the Freedmen's Bureau, an agency created after the US Civil War to aid former slaves and launch institutional reform in the South. Using new historical records and an event-study approach, we estimate the bureau's impact on political, social, and economic outcomes. Vote shares for Democrats, the party that previously championed slavery and opposed Black civil rights, initially eroded in bureau counties, but these impacts faded as federal oversight weakened. Racial backlash emerged rapidly and persisted, suggesting White majorities sought to offset Black progress. (JEL D63, D72, J15, N31, N41)",
    "published": "2026-10-30T13:40:36Z",
    "relevance": "low",
    "topics": []
@@ -1743,14 +1700,83 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20241561",
-   "title": "Inequality and Racial Backlash: Evidence from the Reconstruction Era and the Freedmen's Bureau",
-   "authors": "Eric Chyn, Kareem Haggag, Bryan A. Stuart",
+   "id": "10.1257/aer.20240666",
+   "title": "Durables and the Marginal Propensity to Spend",
+   "authors": "Nathan Zorzi, Martin Beraja",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20241561",
-   "url": "https://doi.org/10.1257/aer.20241561",
-   "abstract": "How do majority groups respond to narrowing inequality in racially polarized environments? We study this by examining the Freedmen's Bureau, an agency created after the US Civil War to aid former slaves and launch institutional reform in the South. Using new historical records and an event-study approach, we estimate the bureau's impact on political, social, and economic outcomes. Vote shares for Democrats, the party that previously championed slavery and opposed Black civil rights, initially eroded in bureau counties, but these impacts faded as federal oversight weakened. Racial backlash emerged rapidly and persisted, suggesting White majorities sought to offset Black progress. (JEL D63, D72, J15, N31, N41)",
+   "doi": "10.1257/aer.20240666",
+   "url": "https://doi.org/10.1257/aer.20240666",
+   "abstract": "Durables represent a large share of households' marginal propensity to spend (MPX). We develop a quantitative model of spending that takes durables into account and matches a rich set of empirical regularities simultaneously. Scaling the response of nondurables provides a poor approximation of the MPX on durables when it comes to its distribution in the population, its persistence over time, and its cyclicality. As an application, we study how the MPX varies with the size of stimulus checks and find that it declines more slowly compared to a model of purely nondurable spending. (JEL D11, E21, E32, E62, G51)",
+   "published": "2026-10-30T13:40:36Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/aer.20240179",
+   "title": "Residential Segregation and Unequal Access to Local Public Services in India: Evidence from 1.5 Million Neighborhoods",
+   "authors": "Sam Asher, Kritarth Jha, Paul Novosad, Anjali Adukia, Brandon Tan",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20240179",
+   "url": "https://doi.org/10.1257/aer.20240179",
+   "abstract": "We study residential segregation and access to public services across 1.5 million urban and rural neighborhoods in India. Muslim and Scheduled Caste segregation in India is high by global standards and only slightly lower than Black-White segregation in the United States. Within cities, public facilities and infrastructure are systematically less available in Muslim and Scheduled Caste neighborhoods. Nearly all regressive allocation is across neighborhoods within cities—at the most informal and least studied form of government. These inequalities are not visible in the aggregate data typically used for research and policy. (JEL H76, J15, O15, O17, O18, R23)",
+   "published": "2026-10-30T13:40:36Z",
+   "relevance": "medium",
+   "topics": [
+    "城市/区域"
+   ]
+  },
+  {
+   "id": "10.1257/aer.20231684",
+   "title": "The Returns to Government R&D: Evidence from US Appropriations Shocks",
+   "authors": "Andrew J. Fieldhouse, Karel Mertens",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20231684",
+   "url": "https://doi.org/10.1257/aer.20231684",
+   "abstract": "Based on a narrative classification of all significant postwar changes in R&D appropriations for five major federal agencies, we find that an increase in nondefense R&D appropriations leads to increases in various measures of innovative activity and higher business-sector productivity in the long run. We structurally estimate the production function elasticity of nondefense government R&D capital using the SP-IV methodology of Lewis and Mertens (2024) and obtain implied returns of 140 to 210 percent over the postwar period. The estimates indicate that government-funded R&D accounts for one-fifth of business-sector TFP growth since WWII and imply substantial underfunding of nondefense R&D. (JEL D24, E23, H50, O31, O33, O38)",
+   "published": "2026-10-30T13:40:36Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/aer.20231651",
+   "title": "Reproducible Aggregation of Sample-Split Statistics",
+   "authors": "David M. Ritzwoller, Joseph P. Romano",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20231651",
+   "url": "https://doi.org/10.1257/aer.20231651",
+   "abstract": "Statistical inference is often simplified by sample splitting. This simplification comes at the cost of the introduction of randomness not native to the data. We propose a simple procedure for sequentially aggregating statistics constructed with multiple splits of the same sample. The user specifies a bound and a nominal error rate. If the procedure is implemented twice on the same data, the nominal error rate approximates the chance that the results differ by more than the bound. We illustrate the application of the procedure to several widely applied econometric methods. (JEL C20, C30, C52)",
+   "published": "2026-10-30T13:40:36Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/aer.20250081",
+   "title": "The Causal Effects of Global Supply Chain Disruptions on Macroeconomic Outcomes: Evidence and Theory",
+   "authors": "Xiwen Bai, Jesús Fernández-Villaverde, Yiliang Li, Francesco Zanetti",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20250081",
+   "url": "https://doi.org/10.1257/aer.20250081",
+   "abstract": "We study the causal effects of global supply chain disruptions by constructing a new index of real-time port congestion using Automatic Identification System data from container ships and a spatial clustering algorithm. We develop a model with search frictions between producers and retailers that links upstream production slack to downstream supply shortages and captures output and price responses to supply chain shocks. The co-movements of output, prices, spare capacity, and market tightness provide novel identification restrictions. We find that demand and supply shocks drove US disinflation in 2020, while the inflation surge in 2021 was driven mainly by supply chain shocks. (JEL C43, E31, F14, F23, L14, L92)",
+   "published": "2026-10-30T13:40:36Z",
+   "relevance": "medium",
+   "topics": [
+    "城市/区域"
+   ]
+  },
+  {
+   "id": "10.1257/aer.20230448",
+   "title": "The Unequal Economic Consequences of Carbon Pricing",
+   "authors": "Diego R. Känzig",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20230448",
+   "url": "https://doi.org/10.1257/aer.20230448",
+   "abstract": "This paper studies the economic impacts of carbon pricing. Exploiting institutional features of the European carbon market and high-frequency data, I identify carbon policy shocks and trace their dynamic effects. A restrictive carbon policy shock raises energy prices, reduces emissions, spurs green innovation, but decreases economic activity—disproportionately burdening poorer households. Not only are the poor more affected because of their higher energy spending, but they also experience larger income losses. These indirect, general equilibrium effects via income and employment play an important role in the transmission of carbon pricing policies, accounting for about two-thirds of the aggregate consumption response. (JEL E23, E24, O44, Q41, Q54, Q55, Q58)",
    "published": "2026-10-30T13:40:36Z",
    "relevance": "low",
    "topics": []
@@ -1771,14 +1797,40 @@
    ]
   },
   {
-   "id": "10.1257/pol.20240586",
-   "title": "Childhood Health Shocks and the Intergenerational Transmission of Inequality",
-   "authors": "Tine M. Eriksen, Amanda P. Gaulke, Niels Skipper, Jannet Svensson, Peter R. Thingholm",
+   "id": "10.1257/pol.20240652",
+   "title": "China’s Nationwide CO 2 Emissions Trading System: A General Equilibrium Assessment",
+   "authors": "Lawrence H. Goulder, Xianling Long, Chenfei Qu, Da Zhang",
    "journal": "AEJ: Economic Policy",
    "tier": "Public",
-   "doi": "10.1257/pol.20240586",
-   "url": "https://doi.org/10.1257/pol.20240586",
-   "abstract": "This paper documents a socioeconomic gradient in adult labor market penalties stemming from a single chronic and treatable childhood health shock in a country with universal access to health care. Using childhood onset type 1 diabetes, Danish administrative registry data, and causal forests, we estimate substantial variation in the employment and earnings penalties at age 30. These penalties vary systematically with parental income and maternal educational attainment. Our findings help explain the income-health gradient and have important implications for policy discussions related to the design of health care systems. (JEL H51, I12, I13, I18, J16, J23, J31)",
+   "doi": "10.1257/pol.20240652",
+   "url": "https://doi.org/10.1257/pol.20240652",
+   "abstract": "China’s CO 2 emissions trading system, the world’s largest, aims to significantly reduce CO 2 emissions. The system is a tradable performance standard (TPS), differing from cap and trade (C&T). We provide a dynamic general equilibrium assessment that uniquely considers institutional and fiscal features of China that affect policy costs and distributional impacts. Key findings: The TPS’s environmental benefits exceed its costs by a factor of five or more. Interactions with the fiscal system reduce or eliminate the TPS’s cost disadvantage relative to C&T. Introducing auctioning as a complementary source of allowance supply can reduce costs by 30 percent. (JEL D58, O13, P28, Q54, Q58)",
+   "published": "2026-10-29T13:24:18Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/pol.20240883",
+   "title": "How Effective Are R&D Tax Incentives? Reconciling the Micro and Macro Evidence",
+   "authors": "Silvia Appelt, Matěj Bajgar, Chiara Criscuolo, Fernando Galindo-Rueda",
+   "journal": "AEJ: Economic Policy",
+   "tier": "Public",
+   "doi": "10.1257/pol.20240883",
+   "url": "https://doi.org/10.1257/pol.20240883",
+   "abstract": "Recent firm-level studies find R&D tax incentives to be much more effective at stimulating firms’ R&D investment than aggregate analyses suggest. Based on a distributed analysis of official R&D survey and administrative tax relief microdata for 19 OECD countries, we show that two factors can reconcile these contrasting results. First, the limited uptake of R&D tax incentives in most countries makes aggregate studies underestimate the effectiveness of R&D tax incentives. Secondly, R&D tax incentives are (much) less effective for large and R&D-intensive firms, which account for a small share of R&D-performing firms but most aggregate R&D tax relief. (JEL D22, H25, H32, L25, O31)",
+   "published": "2026-10-29T13:24:18Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/pol.20250089",
+   "title": "Inclusive Teaching: Spotting Social Isolation in the Classroom",
+   "authors": "Sule Alan, Michela Carlana, Marinella Leone",
+   "journal": "AEJ: Economic Policy",
+   "tier": "Public",
+   "doi": "10.1257/pol.20250089",
+   "url": "https://doi.org/10.1257/pol.20250089",
+   "abstract": "We evaluate an intervention aimed at addressing social isolation in classrooms. The treatment provides teachers with their students’ social networks and information on developmental risks associated with social exclusion. Using friendship data and incentive-compatible measures, we find that the intervention reduces social isolation and antisocial behavior but does not increase prosocial behavior. Lower antisocial behavior enhances economic efficiency, reflected in higher average student payoffs and reduced inequality. Our findings highlight the personal and communal benefits of addressing social exclusion and antisocial peer dynamics in schools. (JEL D91, I21, I24, I28, J13, Z13)",
    "published": "2026-10-29T13:24:18Z",
    "relevance": "low",
    "topics": []
@@ -1812,27 +1864,40 @@
    ]
   },
   {
-   "id": "10.1257/pol.20250089",
-   "title": "Inclusive Teaching: Spotting Social Isolation in the Classroom",
-   "authors": "Sule Alan, Michela Carlana, Marinella Leone",
+   "id": "10.1257/pol.20240685",
+   "title": "The Role of Race in the Legal Representation of Low-Income Defendants",
+   "authors": "Maya Mikdash, Suhyeon Oh",
    "journal": "AEJ: Economic Policy",
    "tier": "Public",
-   "doi": "10.1257/pol.20250089",
-   "url": "https://doi.org/10.1257/pol.20250089",
-   "abstract": "We evaluate an intervention aimed at addressing social isolation in classrooms. The treatment provides teachers with their students’ social networks and information on developmental risks associated with social exclusion. Using friendship data and incentive-compatible measures, we find that the intervention reduces social isolation and antisocial behavior but does not increase prosocial behavior. Lower antisocial behavior enhances economic efficiency, reflected in higher average student payoffs and reduced inequality. Our findings highlight the personal and communal benefits of addressing social exclusion and antisocial peer dynamics in schools. (JEL D91, I21, I24, I28, J13, Z13)",
+   "doi": "10.1257/pol.20240685",
+   "url": "https://doi.org/10.1257/pol.20240685",
+   "abstract": "Little is known about the role of race in the defense of low-income defendants by court-appointed attorneys. Exploiting the quasirandom assignment of court-appointed attorneys to cases, we test whether attorneys secure better deals for same-race defendants. Results indicate that while Black and White attorneys are similarly effective at representing White defendants, Black defendants who are represented by White rather than Black attorneys are 14–16 percent more likely to have their charges dismissed and 15–26 percent less likely to be incarcerated. Moreover, we find no evidence that having a different-race attorney increases the likelihood of reoffending in the future. (JEL H76, J15, K14, K42)",
    "published": "2026-10-29T13:24:18Z",
    "relevance": "low",
    "topics": []
   },
   {
-   "id": "10.1257/pol.20240582",
-   "title": "The Unintended Consequences of Academic Leniency",
-   "authors": "A. Brooks Bowden, Viviana Rodriguez, Zach Weingarten",
+   "id": "10.1257/pol.18.4.i",
+   "title": "Front Matter",
+   "authors": "",
    "journal": "AEJ: Economic Policy",
    "tier": "Public",
-   "doi": "10.1257/pol.20240582",
-   "url": "https://doi.org/10.1257/pol.20240582",
-   "abstract": "Education is widely recognized as the primary driver of human capital accumulation. However, policies designed to promote educational attainment often overlook students’ endogenous responses. This paper provides empirical evidence of the causal impact of relaxed academic standards on student effort and achievement. We find that academic leniency results in mechanical GPA increases, but significant reductions in effort among lower ability students based on lower attendance and lower numerical grades. These heterogeneous effects compound and exacerbate gaps in engagement and achievement throughout high school, ultimately worsening deficits in human capital accumulation as measured by ACT scores. (JEL H75, I21, I24, I28, J15)",
+   "doi": "10.1257/pol.18.4.i",
+   "url": "https://doi.org/10.1257/pol.18.4.i",
+   "abstract": "",
+   "published": "2026-10-29T13:24:18Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/pol.20240813",
+   "title": "Impacts of Corporate Tax Cuts on Firms and Workers: Evidence from Small Businesses",
+   "authors": "Yige Duan, Terry S. Moon",
+   "journal": "AEJ: Economic Policy",
+   "tier": "Public",
+   "doi": "10.1257/pol.20240813",
+   "url": "https://doi.org/10.1257/pol.20240813",
+   "abstract": "This paper assesses the effects of corporate tax cuts on small firms and their workers. Following a reform in Quebec, Canada, firms receiving tax cuts expand and their workers’ earnings increase compared to workers and firms without tax cuts. We estimate that overall workers bear 35 percent of the tax burden, with larger incidence falling on those with ownership in the companies they work at, through increased profits. Additionally, workers across each tercile of the within-firm earnings distribution benefit from tax cuts, possibly because fair-wage concerns matter when after-tax profits rise due to close interactions among workers in small corporate environments. (JEL D22, H22, H25, J31, L25)",
    "published": "2026-10-29T13:24:18Z",
    "relevance": "low",
    "topics": []
@@ -1853,19 +1918,6 @@
    ]
   },
   {
-   "id": "10.1257/pol.20240900",
-   "title": "Polluted IPOs",
-   "authors": "Meng Miao, Wei Wang, Zhengyu Zuo",
-   "journal": "AEJ: Economic Policy",
-   "tier": "Public",
-   "doi": "10.1257/pol.20240900",
-   "url": "https://doi.org/10.1257/pol.20240900",
-   "abstract": "Chinese companies must undergo a review by a regulator-appointed committee before proceeding with initial public offerings (IPOs). We find that firms—particularly, politically unconnected ones—are more likely to pass this review on polluted days (i.e., with a high level of PM2.5). The effect appears driven by reduced cognitive capacity among reviewers, reflected in fewer and simpler questions raised during review sessions. Notably, firms approved on polluted days show no significant performance difference from other firms within three years after the IPO. The findings suggest that pollution-induced cognitive fatigue may paradoxically reduce distortions in a politically influenced approval process. (JEL D22, G24, G32, K22, P28, P31, Q52)",
-   "published": "2026-10-29T13:24:18Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1257/pol.20240806",
    "title": "The Effect of Deactivating Facebook and Instagram on Users’ Emotional State",
    "authors": "Hunt Allcott, Matthew Gentzkow, Benjamin Wittenbrink, Winter Mason, Arjun Wilkins, Natalie Jomini Stroud, Joshua A. Tucker, ",
@@ -1874,6 +1926,45 @@
    "doi": "10.1257/pol.20240806",
    "url": "https://doi.org/10.1257/pol.20240806",
    "abstract": "We estimate the effect of social media deactivation on users’ emotional state in two large randomized experiments before the 2020 US election. People who deactivated Facebook for the six weeks before the election reported a 0.060 standard deviation improvement in an index of happiness, depression, and anxiety, relative to controls who deactivated for just the first of those six weeks. People who deactivated Instagram for those six weeks reported a 0.041 standard deviation improvement relative to controls. Exploratory analysis suggests that the Facebook effect is driven by people over 35, while the Instagram effect is driven by women under 25. (JEL D12, D91, I31, J16, L82)",
+   "published": "2026-10-29T13:24:18Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/pol.20240837",
+   "title": "A Matter of Time? Measuring Effects of Public Schooling Expansions on Families",
+   "authors": "Chloe R. Gibbs, Jocelyn Wikle, Riley Wilson",
+   "journal": "AEJ: Economic Policy",
+   "tier": "Public",
+   "doi": "10.1257/pol.20240837",
+   "url": "https://doi.org/10.1257/pol.20240837",
+   "abstract": "We leverage pronounced changes in the availability of public schooling for young children—through duration expansions to the kindergarten day—to better understand how an implicit childcare subsidy affects mothers and families. Exploiting full-day kindergarten variation across place and time from 1992 through 2022 and novel data on state-level policy changes, combined with a comparison of children of typical kindergarten-age to older children, we measure effects on parental labor supply and family childcare expenses. Full-day kindergarten expansions were responsible for as much as 24 percent of the growth in employment of mothers with kindergarten-age children in this time frame. (JEL H75, I21, J12, J13, J16, J22)",
+   "published": "2026-10-29T13:24:18Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/pol.20240586",
+   "title": "Childhood Health Shocks and the Intergenerational Transmission of Inequality",
+   "authors": "Tine M. Eriksen, Amanda P. Gaulke, Niels Skipper, Jannet Svensson, Peter R. Thingholm",
+   "journal": "AEJ: Economic Policy",
+   "tier": "Public",
+   "doi": "10.1257/pol.20240586",
+   "url": "https://doi.org/10.1257/pol.20240586",
+   "abstract": "This paper documents a socioeconomic gradient in adult labor market penalties stemming from a single chronic and treatable childhood health shock in a country with universal access to health care. Using childhood onset type 1 diabetes, Danish administrative registry data, and causal forests, we estimate substantial variation in the employment and earnings penalties at age 30. These penalties vary systematically with parental income and maternal educational attainment. Our findings help explain the income-health gradient and have important implications for policy discussions related to the design of health care systems. (JEL H51, I12, I13, I18, J16, J23, J31)",
+   "published": "2026-10-29T13:24:18Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/pol.20240900",
+   "title": "Polluted IPOs",
+   "authors": "Meng Miao, Wei Wang, Zhengyu Zuo",
+   "journal": "AEJ: Economic Policy",
+   "tier": "Public",
+   "doi": "10.1257/pol.20240900",
+   "url": "https://doi.org/10.1257/pol.20240900",
+   "abstract": "Chinese companies must undergo a review by a regulator-appointed committee before proceeding with initial public offerings (IPOs). We find that firms—particularly, politically unconnected ones—are more likely to pass this review on polluted days (i.e., with a high level of PM2.5). The effect appears driven by reduced cognitive capacity among reviewers, reflected in fewer and simpler questions raised during review sessions. Notably, firms approved on polluted days show no significant performance difference from other firms within three years after the IPO. The findings suggest that pollution-induced cognitive fatigue may paradoxically reduce distortions in a politically influenced approval process. (JEL D22, G24, G32, K22, P28, P31, Q52)",
    "published": "2026-10-29T13:24:18Z",
    "relevance": "low",
    "topics": []
@@ -1892,40 +1983,27 @@
    "topics": []
   },
   {
-   "id": "10.1257/pol.20240652",
-   "title": "China’s Nationwide CO 2 Emissions Trading System: A General Equilibrium Assessment",
-   "authors": "Lawrence H. Goulder, Xianling Long, Chenfei Qu, Da Zhang",
+   "id": "10.1257/pol.20240830",
+   "title": "Can You Erase the Mark of a Criminal Record? Labor Market Impacts of Criminal Record Remediation",
+   "authors": "Amanda Agan, Andrew Garin, Dmitri Koustas, Alexandre Mas, Crystal S. Yang",
    "journal": "AEJ: Economic Policy",
    "tier": "Public",
-   "doi": "10.1257/pol.20240652",
-   "url": "https://doi.org/10.1257/pol.20240652",
-   "abstract": "China’s CO 2 emissions trading system, the world’s largest, aims to significantly reduce CO 2 emissions. The system is a tradable performance standard (TPS), differing from cap and trade (C&T). We provide a dynamic general equilibrium assessment that uniquely considers institutional and fiscal features of China that affect policy costs and distributional impacts. Key findings: The TPS’s environmental benefits exceed its costs by a factor of five or more. Interactions with the fiscal system reduce or eliminate the TPS’s cost disadvantage relative to C&T. Introducing auctioning as a complementary source of allowance supply can reduce costs by 30 percent. (JEL D58, O13, P28, Q54, Q58)",
+   "doi": "10.1257/pol.20240830",
+   "url": "https://doi.org/10.1257/pol.20240830",
+   "abstract": "We investigate whether removing a previously obtained criminal record improves employment outcomes. We estimate the causal impact of criminal record remediation laws that have been widely enacted with the goal of improving employment opportunities for millions of individuals with records. We find consistent evidence that removing an existing record does not improve labor market outcomes, on average. A notable exception is participation in gig work through online platforms, which often screen workers based on their records but not their employment histories. The evidence is consistent with records initially scarring labor market trajectories in a way that is difficult to undo later. (JEL H76, J22, J23, K14, K42, M51)",
    "published": "2026-10-29T13:24:18Z",
    "relevance": "low",
    "topics": []
   },
   {
-   "id": "10.1257/pol.20240813",
-   "title": "Impacts of Corporate Tax Cuts on Firms and Workers: Evidence from Small Businesses",
-   "authors": "Yige Duan, Terry S. Moon",
+   "id": "10.1257/pol.20240582",
+   "title": "The Unintended Consequences of Academic Leniency",
+   "authors": "A. Brooks Bowden, Viviana Rodriguez, Zach Weingarten",
    "journal": "AEJ: Economic Policy",
    "tier": "Public",
-   "doi": "10.1257/pol.20240813",
-   "url": "https://doi.org/10.1257/pol.20240813",
-   "abstract": "This paper assesses the effects of corporate tax cuts on small firms and their workers. Following a reform in Quebec, Canada, firms receiving tax cuts expand and their workers’ earnings increase compared to workers and firms without tax cuts. We estimate that overall workers bear 35 percent of the tax burden, with larger incidence falling on those with ownership in the companies they work at, through increased profits. Additionally, workers across each tercile of the within-firm earnings distribution benefit from tax cuts, possibly because fair-wage concerns matter when after-tax profits rise due to close interactions among workers in small corporate environments. (JEL D22, H22, H25, J31, L25)",
-   "published": "2026-10-29T13:24:18Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/pol.18.4.i",
-   "title": "Front Matter",
-   "authors": "",
-   "journal": "AEJ: Economic Policy",
-   "tier": "Public",
-   "doi": "10.1257/pol.18.4.i",
-   "url": "https://doi.org/10.1257/pol.18.4.i",
-   "abstract": "",
+   "doi": "10.1257/pol.20240582",
+   "url": "https://doi.org/10.1257/pol.20240582",
+   "abstract": "Education is widely recognized as the primary driver of human capital accumulation. However, policies designed to promote educational attainment often overlook students’ endogenous responses. This paper provides empirical evidence of the causal impact of relaxed academic standards on student effort and achievement. We find that academic leniency results in mechanical GPA increases, but significant reductions in effort among lower ability students based on lower attendance and lower numerical grades. These heterogeneous effects compound and exacerbate gaps in engagement and achievement throughout high school, ultimately worsening deficits in human capital accumulation as measured by ACT scores. (JEL H75, I21, I24, I28, J15)",
    "published": "2026-10-29T13:24:18Z",
    "relevance": "low",
    "topics": []
@@ -1944,58 +2022,6 @@
    "topics": [
     "公共经济"
    ]
-  },
-  {
-   "id": "10.1257/pol.20240685",
-   "title": "The Role of Race in the Legal Representation of Low-Income Defendants",
-   "authors": "Maya Mikdash, Suhyeon Oh",
-   "journal": "AEJ: Economic Policy",
-   "tier": "Public",
-   "doi": "10.1257/pol.20240685",
-   "url": "https://doi.org/10.1257/pol.20240685",
-   "abstract": "Little is known about the role of race in the defense of low-income defendants by court-appointed attorneys. Exploiting the quasirandom assignment of court-appointed attorneys to cases, we test whether attorneys secure better deals for same-race defendants. Results indicate that while Black and White attorneys are similarly effective at representing White defendants, Black defendants who are represented by White rather than Black attorneys are 14–16 percent more likely to have their charges dismissed and 15–26 percent less likely to be incarcerated. Moreover, we find no evidence that having a different-race attorney increases the likelihood of reoffending in the future. (JEL H76, J15, K14, K42)",
-   "published": "2026-10-29T13:24:18Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/pol.20240883",
-   "title": "How Effective Are R&D Tax Incentives? Reconciling the Micro and Macro Evidence",
-   "authors": "Silvia Appelt, Matěj Bajgar, Chiara Criscuolo, Fernando Galindo-Rueda",
-   "journal": "AEJ: Economic Policy",
-   "tier": "Public",
-   "doi": "10.1257/pol.20240883",
-   "url": "https://doi.org/10.1257/pol.20240883",
-   "abstract": "Recent firm-level studies find R&D tax incentives to be much more effective at stimulating firms’ R&D investment than aggregate analyses suggest. Based on a distributed analysis of official R&D survey and administrative tax relief microdata for 19 OECD countries, we show that two factors can reconcile these contrasting results. First, the limited uptake of R&D tax incentives in most countries makes aggregate studies underestimate the effectiveness of R&D tax incentives. Secondly, R&D tax incentives are (much) less effective for large and R&D-intensive firms, which account for a small share of R&D-performing firms but most aggregate R&D tax relief. (JEL D22, H25, H32, L25, O31)",
-   "published": "2026-10-29T13:24:18Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/pol.20240830",
-   "title": "Can You Erase the Mark of a Criminal Record? Labor Market Impacts of Criminal Record Remediation",
-   "authors": "Amanda Agan, Andrew Garin, Dmitri Koustas, Alexandre Mas, Crystal S. Yang",
-   "journal": "AEJ: Economic Policy",
-   "tier": "Public",
-   "doi": "10.1257/pol.20240830",
-   "url": "https://doi.org/10.1257/pol.20240830",
-   "abstract": "We investigate whether removing a previously obtained criminal record improves employment outcomes. We estimate the causal impact of criminal record remediation laws that have been widely enacted with the goal of improving employment opportunities for millions of individuals with records. We find consistent evidence that removing an existing record does not improve labor market outcomes, on average. A notable exception is participation in gig work through online platforms, which often screen workers based on their records but not their employment histories. The evidence is consistent with records initially scarring labor market trajectories in a way that is difficult to undo later. (JEL H76, J22, J23, K14, K42, M51)",
-   "published": "2026-10-29T13:24:18Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/pol.20240837",
-   "title": "A Matter of Time? Measuring Effects of Public Schooling Expansions on Families",
-   "authors": "Chloe R. Gibbs, Jocelyn Wikle, Riley Wilson",
-   "journal": "AEJ: Economic Policy",
-   "tier": "Public",
-   "doi": "10.1257/pol.20240837",
-   "url": "https://doi.org/10.1257/pol.20240837",
-   "abstract": "We leverage pronounced changes in the availability of public schooling for young children—through duration expansions to the kindergarten day—to better understand how an implicit childcare subsidy affects mothers and families. Exploiting full-day kindergarten variation across place and time from 1992 through 2022 and novel data on state-level policy changes, combined with a comparison of children of typical kindergarten-age to older children, we measure effects on parental labor supply and family childcare expenses. Full-day kindergarten expansions were responsible for as much as 24 percent of the growth in employment of mothers with kindergarten-age children in this time frame. (JEL H75, I21, J12, J13, J16, J22)",
-   "published": "2026-10-29T13:24:18Z",
-   "relevance": "low",
-   "topics": []
   },
   {
    "id": "10.1016/j.jpubeco.2026.105814",
@@ -2065,19 +2091,6 @@
    ]
   },
   {
-   "id": "10.1016/j.jpubeco.2026.105805",
-   "title": "The impact of preference programs in public procurement: Evidence from veteran set-asides",
-   "authors": "Rodrigo Carril, Audrey Guo",
-   "journal": "Journal of Public Economics",
-   "tier": "Public",
-   "doi": "10.1016/j.jpubeco.2026.105805",
-   "url": "https://doi.org/10.1016/j.jpubeco.2026.105805",
-   "abstract": "",
-   "published": "2026-10-27T11:52:35Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1016/j.jpubeco.2026.105810",
    "title": "Pricing climate risks: Evidence from wildfires and municipal bonds",
    "authors": "Woongchan Jeon, Lint Barrage, Kieran James Walsh",
@@ -2085,6 +2098,19 @@
    "tier": "Public",
    "doi": "10.1016/j.jpubeco.2026.105810",
    "url": "https://doi.org/10.1016/j.jpubeco.2026.105810",
+   "abstract": "",
+   "published": "2026-10-27T11:52:35Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1016/j.jpubeco.2026.105805",
+   "title": "The impact of preference programs in public procurement: Evidence from veteran set-asides",
+   "authors": "Rodrigo Carril, Audrey Guo",
+   "journal": "Journal of Public Economics",
+   "tier": "Public",
+   "doi": "10.1016/j.jpubeco.2026.105805",
+   "url": "https://doi.org/10.1016/j.jpubeco.2026.105805",
    "abstract": "",
    "published": "2026-10-27T11:52:35Z",
    "relevance": "low",
@@ -2736,22 +2762,298 @@
    "published": "2026-10-09T07:43:37Z",
    "relevance": "low",
    "topics": []
-  },
-  {
-   "id": "10.1016/j.jdeveco.2026.103951",
-   "title": "Terrorism and altruistic giving: Evidence from child sponsorship",
-   "authors": "Alberto Posso, Simon Feeny",
-   "journal": "Journal of Development Economics",
-   "tier": "Development",
-   "doi": "10.1016/j.jdeveco.2026.103951",
-   "url": "https://doi.org/10.1016/j.jdeveco.2026.103951",
-   "abstract": "",
-   "published": "2026-10-08T15:25:47Z",
-   "relevance": "low",
-   "topics": []
   }
  ],
  "working_papers": [
+  {
+   "id": "https://www.nber.org/papers/w35995#fromrss",
+   "title": "The Innovation Engel Curve -- by Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w35995#fromrss",
+   "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When AI raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when growth and aggregate welfare rise, households outside the top group can be worse off.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36086#fromrss",
+   "title": "Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing -- by Daniel V. Chaves, Robert Clark, Marco Duarte, Jean-François Houde",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36086#fromrss",
+   "abstract": "We develop a method to quantify misallocation from collusion, accounting for demand-side frictions using a novel model of spatial differentiation. By estimating a non-cooperative equilibrium model, we recover marginal costs and decompose inefficiencies due to collusion versus other frictions. We apply this to Quebec City’s retail gasoline market, which transitioned to uniform-price collusion. We show that colluding on a common focal price causes substantial misallocation, accounting for 80\\% of allocative efficiency gains from marginal-cost pricing. Measures ignoring demand-side frictions overstate collusion’s effect by a factor of eight. Finally, uniform-price collusion introduces dynamic inefficiencies by maintaining excess capacity and reducing investment.",
+   "published": "",
+   "relevance": "high",
+   "topics": [
+    "城市/区域",
+    "企业进入/空间竞争"
+   ]
+  },
+  {
+   "id": "https://www.nber.org/papers/w36087#fromrss",
+   "title": "Optimal Immigration and Long-Run Growth -- by Andrew B. Abel, Stavros Panageas",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36087#fromrss",
+   "abstract": "We introduce immigration into an overlapping-generations growth model. A planner chooses the rate of immigration to maximize the utility of a representative native consumer in the steady state, subject to providing each immigrant with a threshold level of utility. We derive a sufficient condition for the optimal immigration rate to be positive, identifying the components of the marginal cost and marginal benefit of immigration. The planner’s optimal steady state can be implemented in a competitive economy using a fiscal package that taxes (or subsidizes) entry by immigrants and consumption by all residents, along with government bonds.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36088#fromrss",
+   "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods -- by Guillaume Bazot, Eric Monnet, Matthias Morys",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36088#fromrss",
+   "abstract": "The origins of modern financial globalization are often traced to the emergence of the Eurodollar market in the 1960s, but its implications for monetary policy under Bretton Woods remain unclear. This paper revisits international monetary transmission between 1948 and 1971 using a new monthly series of exogenous U.S. monetary policy shocks based on unanticipated daily changes in the Fed discount rate. We show that U.S. monetary tightening strongly affected U.S. inflation, output, and unemployment, while attracting capital inflows primarily through borrowing Eurodollars from the foreign branches of U.S. banks. After the restoration of current account convertibility in 1958, U.S. monetary shocks also increased Eurodollar and foreign interest rates, pointing to growing international financial integration. However, they had no significant effects on foreign output or credit, suggesting that domestic financial regulation and market segmentation continued to insulate Japanese and European economies from international shocks despite the expansion of offshore dollar markets.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36089#fromrss",
+   "title": "Structural Macroeconomics with AI Agents -- by Antonio Coppola, Andreas Schaab",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36089#fromrss",
+   "abstract": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent. We benchmark the resulting estimation against the model’s rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to anticipated payments, source-dependence of consumption behavior, and widespread pre-retirement withdrawals from retirement accounts. We show that AI agents are able to match these empirical regularities simultaneously in a single calibrated economy disciplined only by static balance-sheet moments, with no parameters or prompts fit to any of the spending responses. We apply the model to evaluate counterfactual reforms to the design of social insurance, a setting where the rational model’s poor empirical fit to the governing empirical moments limits its applicability.",
+   "published": "",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
+  },
+  {
+   "id": "https://www.nber.org/papers/w36090#fromrss",
+   "title": "Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution -- by Raj Chetty, Henrik Kleven, Damián Vergara, Danny Yagan",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36090#fromrss",
+   "abstract": "We generalize the Mirrleesian framework to incorporate two features central to public policy debates: (i) the use of “predistributive” policies, such as public education, that reduce inequality before individuals enter the labor market and (ii) social preferences for equality of opportunity. In our model, income inequality arises from heterogeneity in two dimensions: preferences for work and family background. The government accepts inequality arising from preferences, but seeks to offset inequality arising from family background. Taxes and transfers redistribute income regardless of the source of income differences, whereas predistributive policies affect skills based solely on family background. We derive simple policy rules in terms of estimable parameters, providing a normative framework for interpreting the empirical literature on economic mobility. Governments optimally place greater weight on predistribution relative to redistribution when the earnings elasticity with respect to taxes is large and when the earnings elasticity with respect to education is large. Predistribution is also favored when income inequality is driven primarily by preference heterogeneity, because predistribution targets background disadvantage while preserving preference-driven differences. Calibrations based on existing empirical estimates suggest that, relative to the Mirrleesian benchmark, optimal policy is more progressive overall, but the tax and transfer system is less progressive.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36091#fromrss",
+   "title": "Climate Risk in Dynamic Spatial Equilibrium -- by Adrien Bilal, Santiago Franco, Esteban Rossi-Hansberg",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36091#fromrss",
+   "abstract": "We study the economic implications, over time and space, of the aggregate and local risks arising from climate change. We develop a dynamic spatial model of the U.S. economy disaggregated at the county level that features costly forward-looking migration and capital investment decisions, aggregate risk due to uncertain warming trajectories, and local risk due to uncertain exposure to extreme weather. We achieve tractability by leveraging the ‘Master Equation’ representation of the economy. We estimate structural elasticities and county-level damage functions by matching reduced-form estimates linking population, income, and investment to coastal storms and heat waves. We compare two market structures: island capitalists who hold only local capital, and diversified capitalists who hold capital everywhere. Three lessons emerge. Local risk from shifting weather distributions is far larger than aggregate risk from uncertain warming paths in any given year, although the persistence of aggregate risk makes their lifetime costs comparable for exposed investors. Equilibrium responses of capital prices and diversification insure investors against most of this risk. As a result, the welfare cost of climate risk is small relative to the cost of the warming trend itself.",
+   "published": "",
+   "relevance": "high",
+   "topics": [
+    "城市/区域",
+    "企业进入/空间竞争"
+   ]
+  },
+  {
+   "id": "https://www.nber.org/papers/w36092#fromrss",
+   "title": "Do Information Sharing Platforms Facilitate Coordination? Evidence from the Collapse of a Cartel -- by Robert Clark, Jean-François Houde",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36092#fromrss",
+   "abstract": "Platforms aggregating sales data face growing scrutiny, yet their effects on collusion and efficiency remain ambiguous. We study Québec’s gasoline industry, where cartels operated until the Competition Bureau’s 2006 investigation, while a market-intelligence provider collected stations’ sales volumes. We model how volume reports complement communication and derive a revealed-preference test: participation should decline when collusion collapses if reports facilitate coordination. Participation fell 13 percentage points but persisted, suggesting both efficiency and collusive value. Volume shifted toward neighborhoods where stations stopped sharing, consistent with more aggressive pricing. We conclude that even passive platforms can facilitate collusion with granular and timely data.",
+   "published": "",
+   "relevance": "medium",
+   "topics": [
+    "城市/区域"
+   ]
+  },
+  {
+   "id": "https://www.nber.org/papers/w36093#fromrss",
+   "title": "The Rise of the Contract Workforce in U.S. Manufacturing -- by Matthew Dey, Susan N. Houseman",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36093#fromrss",
+   "abstract": "Research on labor market issues often relies on employment measures that capture only the direct-hire employees of firms. Although prior studies have pointed to high levels of contract labor in some sectors, lack of data has hampered research into the size of this workforce and its broader implications for workers and labor market analyses. We help fill this data gap with a study of contract workers in U.S. manufacturing. Using microdata from the Occupational Employment and Wage Statistics program and the Quarterly Census of Employment and Wages, we develop a new method for imputing staffing services workers in core manufacturing occupations to detailed industries by occupation, area, and year. We estimate that the share of contract workers in manufacturing’s core occupations rose from 1.7 percent in 1990 to 5.4 percent in 1997. The contract share continued to grow in the 2000s, even as direct-hire employment in manufacturing declined sharply, peaking at 10.0 percent in 2015. The shift to contract workers can explain 22 percent of the employment decline in core manufacturing jobs from 1990 to 2018 and 10 percent of the decline from 1997 to 2018. We find that the share of contract use varies considerably across industries and areas.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36094#fromrss",
+   "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI -- by Joshua S. Gans, Peter Landry",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36094#fromrss",
+   "abstract": "Training for an occupation pays off only if AI does not take its work first. We extend Mincer's occupational choice model so that AI takes an occupation's premium at a rate rising with its pay, and workers may misjudge AI's pace. Workers who share an underestimate of AI accept less pay, leaving them underpaid, slowing automation, and keeping open occupations that would otherwise close, while overestimation can have the opposite effects. When workers disagree, the most optimistic train, choosing the most exposed occupations, so pay can reflect underestimation even where fear is widespread. Pay reveals entrants' relative beliefs; only realised losses reveal whether they underestimate AI.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36095#fromrss",
+   "title": "Skills That Pay: The Differential Returns to Academic Achievement -- by Cameron Conrad, Nolan G. Pope, George W. Zuo",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36095#fromrss",
+   "abstract": "Schools devote thousands of instructional hours to different subjects, but without evidence on how achievement in each subject influences long-run outcomes, policymakers cannot optimally allocate students’ time. Using linked Maryland administrative data, we show that achievement in different K-12 subjects predicts adult outcomes very differently. A one standard deviation increase in math scores predicts $8,100 higher annual earnings at ages 29-32, nearly four times the $2,200 gradient for English, although both predict college completion. Degree attainment and field explain most of the English earnings gradient but only about half of the math gradient. Within subjects, applied reasoning skills such as mathematical modeling and writing predict earnings more strongly than content knowledge. Math and English act as substitutes for early milestones but as complements for BA completion and earnings.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36096#fromrss",
+   "title": "Not All Bids Are Equal: Racial Gaps in the Housing Market -- by Zach Babat, Jonathan Goodman, Lu Han, Christopher Timmins",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36096#fromrss",
+   "abstract": "We study racial disparities in the acceptance of purchase offers for single-family homes using records of winning and losing bids in the Denver and Colorado Springs metropolitan areas from 2014 to 2024. Comparing offers for the same listing and conditioning on price, financing, contract terms, and buyer-agent fixed effects, we estimate that Asian, Black, and Hispanic bidders are 3.5, 4.1, and 4.3 percentage points less likely, respectively, to win than comparable white bidders. A conditional logit model estimated on sales by individual sellers implies bid-equivalent penalties of 1.1-1.6 percent. The estimated penalties are larger for listings with more bidders and in faster-moving markets, consistent with stronger seller alternatives expanding the scope for non-price considerations. The estimated penalties also vary with seller and neighborhood characteristics. These findings identify offer acceptance as an important margin of racial disparity in access to homeownership.",
+   "published": "",
+   "relevance": "medium",
+   "topics": [
+    "城市/区域"
+   ]
+  },
+  {
+   "id": "https://www.nber.org/papers/w36097#fromrss",
+   "title": "The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S. -- by Tomas J. Philipson, Deyu Zhang, Shumaila Abbasi, Qi Zhao, Katherine J. Kosch, Manish Mittal",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36097#fromrss",
+   "abstract": "This paper evaluates the net present value of an investment in eliminating the hepatitis C virus (HCV) in the United States. We construct 35-year projections of HCV-related medical costs and disease burden. We monetize avoided health losses and reductions in treatment and prevention expenditures under a counterfactual elimination scenario and compare these benefits to the investment costs required to achieve elimination. A ten-year national elimination program requiring approximately $134 billion would generate an estimated $23.7 trillion in societal value over 35 years, or roughly $677 billion in societal benefit each year. We find that every dollar invested returns about $142 in present value at a discount rate of 3% and $109 at a discount rate of 10%. A large part of the value is approximately 37 million life-years saved, corresponding to $22 trillion in monetized health gains as valued by federal government metrics. Part of the health gain is that HCV elimination also produces substantial spillover value for the transplant system by reallocating 88,043 liver transplants, or 2,516 per year, and creating approximately 21,000 additional transplantable organs, comparable to reducing the current U.S. waiting list by 18.8%. We find that a small share of the total value accrues to manufacturers delivering the innovative medicines: approximately 0.47% of the total value created, or $3.2 billion per year averaged over the 35-year horizon. These findings indicate that evaluations focused solely on near-term public spending substantially understate the economic case for HCV elimination. Incorporating comprehensive social value may better inform federal and state policy decisions and support evidence-based investments in disease elimination programs.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36098#fromrss",
+   "title": "Do Firm Effects Add Up? -- by Xun Huang, Thibaut Lamadon, Magne Mogstad, Daniel Wilhelm, Azeem Shaikh",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36098#fromrss",
+   "abstract": "Empirical studies often use panel data to regress the wages paid to workers on fixed effects for the identities of the workers and the firms in which they work. Despite the ubiquity of these regressions, the appropriate interpretation of the resulting firm effect estimates remains elusive. We provide necessary and sufficient conditions for firm effect estimates to accurately describe the wage changes that accompany the mobility of workers between firms. We also show the additional assumptions needed for firm effects estimates to be interpreted as the causal wage effects of a randomly drawn worker moving between firms. These additional assumptions do not have testable implications, in contrast to the conditions needed for the estimates to be interpreted descriptively. The key to deriving these results is to show how firm effect estimates add up: the firm effect contrast for any pair of origin and destination firms first sums the wage changes of moving between firms within paths starting at the origin firms and ending in the destination firm, and then takes a positively weighted average of these sums across paths. The paths will generally involve firms other than the origin and destination firms, and these intermediate firms may differ systematically and so can the workers moving between them. As a result, the conditions needed for the firm effects to be interpreted descriptively or causally are likely to fail. We therefore propose alternative estimators that can be given the same descriptive or causal interpretation under weaker conditions. We use Italian employer-employee data to show the empirical relevance of our theoretical results. This analysis examines several prominent conclusions about firm effects and their dispersion.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36099#fromrss",
+   "title": "The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda -- by Lasse Brune, Kim Fe Cramer, Dean Karlan, Natalia Seimel, Christopher R. Udry",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36099#fromrss",
+   "abstract": "We study the shape of returns to capital by randomly varying lump-sum grant size within a Ugandan multi-faceted anti-poverty program. The small grants program substantially raises consumption, productive assets, and well-being, but a threefold larger grant adds little beyond modest asset accumulation. This is true whether granted to individuals or to a community loan fund designed to generate more efficient capital allocation. Groups allocate loans to members with higher program returns, but not with higher marginal returns to capital. A cross-randomized market-development intervention raises program returns and thus supports an interpretation that complementary inputs, not capital, bind at the margin.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36100#fromrss",
+   "title": "Social Security Math and Modeling: A Primer for Economists -- by Kent Smetters",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36100#fromrss",
+   "abstract": "Renewed interest in Social Security motivates this comprehensive primer for public economists. Topics include accounting metrics, lifetime incidence, microfoundations of macro responses, policy equivalencies, welfare, the role of missing insurance markets, and political economy. I show analytically that standard “headline” accounting measures, including the long-run actuarial balance, convey little economic information while less prominent “appendix” measures of open- and closed-group obligations capture transversality and capital effects. Household saving responses to pay-as-you-go (PAYG) financing and reform are algebraically bounded. The classic intergenerational zero-sum result is extended to elastic labor supply. Despite this, I give an example of Pareto-improving privatization as well as a condition ruling out such gains. Without fairly priced private annuities, the disposition of non-annuitized assets at death determines whether PAYG raises or lowers stationary welfare. Common trust fund equity proposals cost future generations more, after adjusting for risk, than raising payroll taxes today. A median voter generally supports continuing actuarially unfair PAYG but may selfishly favor efficient education spending on the next generation. Some reforms are not time consistent under standard trigger strategies, so their savings projected today may not materialize.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36101#fromrss",
+   "title": "Pricing the Graduate Ladder: Years, Degrees, and the Measured Return to Education -- by Sarah Turner",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36101#fromrss",
+   "abstract": "The canonical presentation of the human capital earnings function (HCEF, sometimes called the Mincer equation) as a regression of log wages on years of education is a foundational tool for studying the structure of wages and determinants of inequality. Even as the Census and CPS have recorded the highest degree held since 1990 and 1992, many presentations continue to rely on the years-of-attainment representation. Between 1992 and 2024, the share of adults ages 25 to 64 with graduate degrees increased from 8.0% to 15.3% (and from 5.4% to 12.8% among those ages 25 to 34), making this group an increasingly consequential part of the labor force, particularly at the top of the earnings distribution. From 1992–94 to 2022–24, the log wage premium over high school rose 6 log points for the BA and 10, 17, and 19 log points for master’s, professional, and doctoral degrees. These differential changes are not proportional to assigned years of education. Specifying educational attainment by earned credentials rather than by a linear function in years of schooling raises the share of the 1999–2001 to 2022–24 rise in the variance of log wages attributed to education prices from 38% to 47%. Differences of these magnitudes, combined with the existence of data series extending more than three decades, make the case for models and measurement specifying educational attainment in terms of degrees rather than years of attainment.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36102#fromrss",
+   "title": "Relationships and Responsibility -- by Laura E. Boudreau, Julia Cajal-Grossi, Canyon Can, Rocco Macchiavello",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36102#fromrss",
+   "abstract": "Do long-term sourcing relationships in global supply chains protect workers from economic shocks? Studying order cancellations during Covid-19 in Bangladesh’s garment sector, we find that buyers relying on long-term supplier relationships cut purchases as much as other buyers but provided more support and preserved more relationships. Employment remained stable at their suppliers but fell by 7-8% elsewhere. Their workers experienced better employment, income, savings, and health during and after the shock. A model clarifies how sourcing and employment relationships sustain each other and rationalizes these facts; this suggests that relational sourcing provides informal insurance to workers in global supply chains.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36103#fromrss",
+   "title": "Optimal Tariffs with Trade Dynamics -- by George A. Alessandria, Jiaxiaomei Ding, Shafaat Y. Khan, Carter B. Mix",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36103#fromrss",
+   "abstract": "We study how the dynamics of trade adjustment determine the optimal unilateral import tariff. The optimal tariff exploits a tariff-imposing country’s monopsony power on foreign exports. In a static model, that monopsony power is maximized with a tariff equal to the inverse of the foreign country’s export supply elasticity. But, when trade responds gradually to tariff changes, that export supply elasticity—and the imposing country’s monopsony power—also changes over time. We show both analytically and quantitatively that the optimal one-time tariff chosen by a government with full commitment depends on the full dynamic path of the foreign export supply elasticity and aggregate economy. If the government can commit to a path of tariffs, it chooses tariffs that start high and fall to a lower level over time to exploit the relative fixity of trade in the short run and lessen the long-run distortion. Finally, without commitment, there is a protectionism bias that leads the optimal tariff to primarily depend on the short-run foreign export supply elasticity.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36104#fromrss",
+   "title": "Market Returns, Social Value, and the Direction of Innovation: Evidence from U.S. Biomedical R&D -- by Luis Cabral, Chiara Gardenghi, Deepak Hegde, Junrui Lin",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36104#fromrss",
+   "abstract": "What determines the direction of innovation when the organizations that fund it pursue different objectives? We study U.S. biomedical R&D, where a private sector maximizing expected returns and a public sector maximizing social health value face the same menu of diseases and choose how much to invest in each. We construct a new disease-year panel of 85 diseases spanning 2002–2019 and estimate how much each sector values different disease attributes when making investment decisions. We find that the two sectors build systematically different investment portfolios: both favor high-burden diseases, but only private activity responds to commercial attributes such as revenue potential and the existing science base. The sharpest difference is demographic: conditional on burden, scientific opportunity, and revenue potential, private investment is lower, and public funding is higher, for diseases that are relatively more common among Black Americans—a gap that lower revenue explains only in part, and that unequal access to clinical trials does not explain. We show that current public effort compensates the private shortfall only partially and unevenly across diseases. More broadly, whenever one sector values investment opportunities by private return and another by social value, their portfolios diverge and the public sector acts as a partial residual investor—a pattern that is not specific to health. We discuss the implications of our findings for pharmaceutical companies’ investment decisions, payers’ and insurers’ coverage strategies, and public agencies’ priority setting.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36106#fromrss",
+   "title": "A Theory of Strategic Sovereignty -- by Sultan Mehmood, Shahir Safi, Leonard Wantchekon",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36106#fromrss",
+   "abstract": "Foreign powers often intervene to weaken governments they oppose. Yet visible intervention can strengthen an incumbent’s political position at home without making citizens more supportive of it. We develop a theory of strategic sovereignty to explain this paradox. Citizens with domestic grievances care not only about whether political change occurs, but also about whether that change reflects their own objectives and remains under domestic control. We separate foreign intervention into its intensity, which weakens the regime materially, and its visibility, which determines how strongly the foreign power appears to own domestic political change. In a global game of regime change, citizens choose among protest, mobilization in defense of sovereignty, and inactivity, while their valuation of the incumbent remains fixed. Visible foreign ownership weakens the autonomy and appeal of domestic protest, moving citizens who continue to oppose the incumbent out of protest, making domestic replacement less likely without requiring greater alignment with the regime. More intervention strengthens the opposition when the sponsor claims no ownership and can weaken it when the claim is sufficiently visible. A foreign power can also choose more visible ownership than the domestic movement prefers. With costly repression, greater foreign visibility can also reduce both protest and repression while increasing incumbent survival. When the incumbent can negotiate a democratic exit, the same foreign support can promote democratization without a public ownership claim and impede it with one. Historical episodes from the Bay of Pigs, communist Albania, and contemporary Iran illustrate how foreign involvement can reshape the political meaning of domestic opposition even when underlying grievances remain unchanged. Foreign intervention can therefore weaken the state materially while weakening its domestic opposition politically.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36107#fromrss",
+   "title": "The Returns to College(s): Evaluating College Value-Added -- by Jack Mountjoy, Brent R. Hickman",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36107#fromrss",
+   "abstract": "We empirically evaluate the prospects of credible value-added measures (VAMs) for individual U.S. colleges. Using linked administrative data spanning the state of Texas, we first estimate a variety of college-specific VAMs using the most prominent observational methods. We then use quasi-experimental enrollment variation from admission discontinuities to evaluate these VAMs. The most popular VAMs, which simply average the outcomes of students from each college, overpredict colleges’ causal impacts on degree completion and earnings by a factor of two. Regression-adjusted VAMs with typical controls like test scores and demographics overpredict degree gains, but accurately predict earnings gains. More stringent VAMs that incorporate application and admission controls accurately predict degree gains, but underpredict earnings gains, especially when comparing students admitted to the same schools. We find that such students who willingly decline a more selective admission offer tend to have unusually high earnings at their less selective choice, consistent with self-selection. These results provide new evidence on college VAM credibility and student selection into colleges.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36108#fromrss",
+   "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh -- by Yusuke Kuroishi, Cameron LaPoint, Yuhei Miyauchi",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36108#fromrss",
+   "abstract": "Why is corporate credit expensive in developing economies? We study banks’ market power using Bangladesh’s 2009 lending rate cap and credit registry data. Using difference-in-differences designs with variation in pre-regulation branch-level interest rates, we find that a one-percentage-point cap-induced rate reduction increased outstanding corporate lending by 36% through increases in the number of loans and average loan balances. We find no statistically significant increase in measured portfolio risk and no pricing spillovers to other product segments. The findings are consistent with banks’ pricing power restricting corporate credit provision and highlight competition among banks as an important margin of financial development.",
+   "published": "",
+   "relevance": "medium",
+   "topics": [
+    "因果推断方法"
+   ]
+  },
+  {
+   "id": "https://www.nber.org/papers/w36109#fromrss",
+   "title": "Police can Improve Arrest Rates for Shootings: A Quasi-experimental Evaluation of the Denver FAST Unit -- by Anthony A. Braga, Philip J. Cook, Ajenai Clemmons, Lisa Barao, Aaron Chalfin, John MacDonald, Ben Struhl",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36109#fromrss",
+   "abstract": "For many years, arrest rates for nonfatal shootings in US cities have been disturbingly low, with recent estimates suggesting that only one-third of these incidents are cleared by arrest. In 2020, the Denver Police Department launched the Firearm Assault Shoot Team (FAST), a specialized unit tasked with investigating nonfatal shootings with the same urgency as homicides. We evaluate the impact of this organizational change on the likelihood that nonfatal shootings result in an arrest. We estimate the impact of the FAST unit on the frequency with which nonfatal shootings are cleared by arrest. Using data from the period spanning 2017-2023, we estimate that the FAST unit increased the arrest rate for nonfatal shootings by approximately 19 percentage points, from 26% to 45%. These results are robust to alternative identification strategies, multiple comparison groups – including other gun assaults, homicides and burglaries – and a battery of placebo tests. We also report evidence consistent with an important mechanism underlying these gains – FAST detectives carry sufficiently light caseloads to devote more time to developing witnesses and securing victim cooperation. Our findings suggest that specialized investigative units, coupled with manageable caseloads, can substantially improve clearance rates for nonfatal shootings.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://www.nber.org/papers/w36110#fromrss",
+   "title": "Reference Points as Information -- by Mark Dean, Benjamin Enke, Thomas Graeber, Pietro Ortoleva",
+   "authors": "",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36110#fromrss",
+   "abstract": "We develop a model of reference dependence based on the idea that reference points provide comparative information. When people are uncertain how much they value an option, they may still be able to tell whether it is better or worse than a reference point on each dimension, thus obtaining ordinal comparative information. We show that value uncertainty and comparative information generate familiar regularities such as thinking in gain-loss categories; avoiding losses; income targeting and bunching; a preference for advantages over tradeoffs; behavioral attenuation; simultaneous overreaction to small and underreaction to large changes; and---when allowing for caution regarding value uncertainty---the endowment effect. The model predicts that reference effects are generally most pronounced when value uncertainty is high and the reference point well-known. We also develop a theory of endogenous reference point formation in which the reference point is given by the option that delivers the most informative comparison for valuation. This yields several novel predictions, including when the reference point is determined by the status quo, expected outcomes, or similarity-based memory. Finally, we formulate a theory of endogenous choice bracketing, showing narrow brackets can be optimal when they produce sufficiently precise comparative information.",
+   "published": "",
+   "relevance": "low",
+   "topics": []
+  },
   {
    "id": "https://www.nber.org/papers/w36061#fromrss",
    "title": "Lost in Transition: Financial Barriers to New Technologies -- by Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen",
@@ -10469,12 +10771,106 @@
  ],
  "news": [
   {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeElJVkZkV2c3UG9JLVY1UkhNc09ndlkwM2tnbTI2WEVpY18tUjZaelhWZi1tWldjV1pGSGJSSjY5enQyRVRtNTNlUGhXRUROcVBGcmtUaWpGUW5xQVlHTC15X1U0eVZIYnlvUGhxRXdVTnV3Z2xUbVFRcENCZWR0c3FaWmh4WlI1cVpkMUpWREdsTE5G?oc=5",
+   "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA - ESPN",
+   "source": "Google News: 赌博监管",
+   "category": "gambling",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeElJVkZkV2c3UG9JLVY1UkhNc09ndlkwM2tnbTI2WEVpY18tUjZaelhWZi1tWldjV1pGSGJSSjY5enQyRVRtNTNlUGhXRUROcVBGcmtUaWpGUW5xQVlHTC15X1U0eVZIYnlvUGhxRXdVTnV3Z2xUbVFRcENCZWR0c3FaWmh4WlI1cVpkMUpWREdsTE5G?oc=5",
+   "summary": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA ESPN",
+   "published": "2026-12-07T18:45:00+00:00",
+   "relevance": "high",
+   "topics": [
+    "赌博/博彩"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlV2dGZaYktYWGNNWExLcUhMYWw0Q3dsUlplZ25WcllfM3hoZ0poQUZud2h6N252bFpkdXp6d19uR1VTbWZMRmtoLVNIcTYyS3F4QU9VMHZuYnJvZUxucjRvWHhLdUx3VWFFSW5vVGhsRWtVVHhQS1ZUVXFGTGYwN0cxb0ktV1RrZ2V5cTRQc1VfTG1iM0taZUkxQkphblpDQ0HSAacBQVVfeXFMTkFEX245dEYtc3VHd0xlb1BHakdTWEhsRUpPRTRyN2VJZ09sT1BmZEtWZUs2bTd0ZjZzOFZQMnhPeDU0aUx2X0FrQ0N6RWNkZk5yekpuOFVFdkJIWGdxbGdqUEFmdGMwZE14ajh2U0VORFRNY3lGNHpXNWQydVVxd2l2bkNpc2JBcmlqOFFSYzM0N2hMOTRPQXhVbDdDckpGODVvYVJnczQ?oc=5",
+   "title": "Weekly Bankruptcy Alert December 7, 2026 (For the week ending December 6, 2026) - The National Law Review",
+   "source": "Google News: 破产政策",
+   "category": "bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlV2dGZaYktYWGNNWExLcUhMYWw0Q3dsUlplZ25WcllfM3hoZ0poQUZud2h6N252bFpkdXp6d19uR1VTbWZMRmtoLVNIcTYyS3F4QU9VMHZuYnJvZUxucjRvWHhLdUx3VWFFSW5vVGhsRWtVVHhQS1ZUVXFGTGYwN0cxb0ktV1RrZ2V5cTRQc1VfTG1iM0taZUkxQkphblpDQ0HSAacBQVVfeXFMTkFEX245dEYtc3VHd0xlb1BHakdTWEhsRUpPRTRyN2VJZ09sT1BmZEtWZUs2bTd0ZjZzOFZQMnhPeDU0aUx2X0FrQ0N6RWNkZk5yekpuOFVFdkJIWGdxbGdqUEFmdGMwZE14ajh2U0VORFRNY3lGNHpXNWQydVVxd2l2bkNpc2JBcmlqOFFSYzM0N2hMOTRPQXhVbDdDckpGODVvYVJnczQ?oc=5",
+   "summary": "Weekly Bankruptcy Alert December 7, 2026 (For the week ending December 6, 2026) The National Law Review",
+   "published": "2026-12-07T18:22:16+00:00",
+   "relevance": "high",
+   "topics": [
+    "破产/家庭财务"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZW1CSjlFZllIajVQdW9zSkVibS1Ib1pfOUprVFpERFd2c2llQ09rRjVqMENWZzNKbEFoYTdCbUFSTlEtUHY5aFJXRmJJWTBYN2gwTlpCVWhNSkVvcnJFb19PZ19JU1p1YlVrTG9uQWl5cllHeUJSUnQ0ajEwSTZlSElHOHBDeEZtWV9FRmZOSGRyLWpJRWNxdW5WdTZ1NVNDVXc?oc=5",
+   "title": "Conrad Law expands into consumer bankruptcy representation - Brattleboro Reformer",
+   "source": "Google News: 破产政策",
+   "category": "bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZW1CSjlFZllIajVQdW9zSkVibS1Ib1pfOUprVFpERFd2c2llQ09rRjVqMENWZzNKbEFoYTdCbUFSTlEtUHY5aFJXRmJJWTBYN2gwTlpCVWhNSkVvcnJFb19PZ19JU1p1YlVrTG9uQWl5cllHeUJSUnQ0ajEwSTZlSElHOHBDeEZtWV9FRmZOSGRyLWpJRWNxdW5WdTZ1NVNDVXc?oc=5",
+   "summary": "Conrad Law expands into consumer bankruptcy representation Brattleboro Reformer",
+   "published": "2026-12-07T17:22:24+00:00",
+   "relevance": "high",
+   "topics": [
+    "破产/家庭财务"
+   ]
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
+   "title": "Monday assorted links",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
+   "summary": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT obituary for La Monte Young. 5. Ethan Mollick: “We will need to reconstruct […] The post Monday assorted links appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-07T16:54:21+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery",
+   "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery",
+   "summary": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the […] The post The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery? appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-07T12:17:17+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
+   "title": "Structural Macroeconomics with AI Agents",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
+   "summary": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing […] The post Structural Macroeconomics with AI Agents appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-07T12:01:05+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
+   "title": "Ideas that were surprisingly early, or late",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
+   "summary": "Here are a few ideas or practices that came surprisingly early: Smelting copper in furnaces at 1100 degrees Celsius, in 3500 BC Babylonians can forecast eclipses decades in advance, 700 BC Cataract surgery in Inda, 600 BC Eratosthenos estimates the circumference of Earth with reasonable accuracy And for the surprisingly late: Double-entry bookkeeping, from the […] The post Ideas that were surprisingly early, or late appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-07T06:11:37+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
+   "title": "The show so far",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
+   "summary": "New reporting from Reuters: – Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November. – The NSA is considering new regulations requiring U.S. government-issued security clearances for cryptography work done by anyone working in the AI industry. – The NSA is […] The post The show so far appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-06T22:31:10+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
    "id": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
    "title": "Sunday assorted links",
    "source": "Marginal Revolution",
    "category": "econ",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
-   "summary": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joyce Carol Oates favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And DNGDNGDNG – Vestigio, unpleasant music from Peru. 6. Do not forget Sister Wendy! 7. Jason Furman on […] The post Sunday assorted links appeared first on Marginal REVOLUTION .",
+   "summary": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And DNGDNGDNG – Vestigio, unpleasant music from Peru. 6. Do not forget Sister Wendy! 7. Jason Furman on AI […] The post Sunday assorted links appeared first on Marginal REVOLUTION .",
    "published": "2026-12-06T17:19:41+00:00",
    "relevance": "low",
    "topics": []
@@ -11102,114 +11498,20 @@
    "published": "2026-11-28T06:02:07+00:00",
    "relevance": "low",
    "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMFV1WWF2RG9iZ3oxQWh5d3hOVEpWZEYzaWVrbk0xd2dram1XVy1NTkJLZjEtMmRyem1UckFJN1RkNzA1ZGhnLWd3bU1md245Z2dERXkxeGNheVdmS18tQ0I4SUhGN3RIampDV05nc212MVVHS2pRSFREUEVGOTVFYWVPN0ZPNWhRMG45cVNWTF9mcGJ5U3N1T1ZNZ3Myb3pOV0tnSW1QWTNDV1hPSUFiTzI4ZFU1bGxjX0hHZkVTZFBwVV9a?oc=5",
-   "title": "Isle of Wight County bankruptcy filings rise for fifth straight year, study finds - Smithfield Times",
-   "source": "Google News: 破产政策",
-   "category": "bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMFV1WWF2RG9iZ3oxQWh5d3hOVEpWZEYzaWVrbk0xd2dram1XVy1NTkJLZjEtMmRyem1UckFJN1RkNzA1ZGhnLWd3bU1md245Z2dERXkxeGNheVdmS18tQ0I4SUhGN3RIampDV05nc212MVVHS2pRSFREUEVGOTVFYWVPN0ZPNWhRMG45cVNWTF9mcGJ5U3N1T1ZNZ3Myb3pOV0tnSW1QWTNDV1hPSUFiTzI4ZFU1bGxjX0hHZkVTZFBwVV9a?oc=5",
-   "summary": "Isle of Wight County bankruptcy filings rise for fifth straight year, study finds Smithfield Times",
-   "published": "2026-11-28T00:09:25+00:00",
-   "relevance": "high",
-   "topics": [
-    "破产/家庭财务"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnpMR3FrLXZ1eUpvSi1IWF9BS25KczdXdGVQSExVM3plMjY1QUloM2JMVm1xazRMOGNaQmloQXhxSE5oMU05TWJRd1lMdHF4X2VDeHk5elFLdXhTT1I5MnYzNWd3YTJ2Ym1TRF9zQ3V1T0FoclloTzY3UDVTTFJsX3dhdHpVaG1va3F6dnhabEs?oc=5",
-   "title": "Small business bankruptcies rise in 2026 - Spectrum News",
-   "source": "Google News: 破产政策",
-   "category": "bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnpMR3FrLXZ1eUpvSi1IWF9BS25KczdXdGVQSExVM3plMjY1QUloM2JMVm1xazRMOGNaQmloQXhxSE5oMU05TWJRd1lMdHF4X2VDeHk5elFLdXhTT1I5MnYzNWd3YTJ2Ym1TRF9zQ3V1T0FoclloTzY3UDVTTFJsX3dhdHpVaG1va3F6dnhabEs?oc=5",
-   "summary": "Small business bankruptcies rise in 2026 Spectrum News",
-   "published": "2026-11-27T20:13:00+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://causalinf.substack.com/p/placebo-treatment-distributions-in",
-   "title": "Placebo treatment distributions in difference-in-differences and synthetic control",
-   "source": "Causal Inference (Scott Cunningham)",
-   "category": "newsletter",
-   "url": "https://causalinf.substack.com/p/placebo-treatment-distributions-in",
-   "summary": "Guest post by Kyle Butts",
-   "published": "2026-11-27T19:45:36+00:00",
-   "relevance": "medium",
-   "topics": [
-    "因果推断方法"
-   ]
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-   "title": "Friday assorted links",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-   "summary": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5. Luis Garicano on messy jobs (NYT). 6. Public platform with open math problems. The post Friday assorted links appeared first on Marginal REVOLUTION .",
-   "published": "2026-11-27T17:39:47+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX0tLTFZtY0kzWDBuMjV1YngzMnhZWTVrd2JSUkdyRHRzay0zTnpscHhFdVJjYlJlRGp0cFNTZ1Mtd1pXYlJ6a0lBWTZuZl9EeEZiUTZQSjN3WHBSWDhZWEJFcHhDYTU5dGV0cGxGdVYzTUZtZS1PTDJ4VmhzWVQ5d3hmYU9DR2RWVjdZTURWVEFlSHlUTDgtMmRZdU1JMUdfTm92OXVrRVVYOGU5aElWcmdMWVdLY2pOeHo1c2NfM0NacGJYbjlKTU5R?oc=5",
-   "title": "Bankruptcy filings jump 12.7% in Hamilton County as more people struggle with debt - Chattanooga Times Free Press",
-   "source": "Google News: 破产政策",
-   "category": "bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX0tLTFZtY0kzWDBuMjV1YngzMnhZWTVrd2JSUkdyRHRzay0zTnpscHhFdVJjYlJlRGp0cFNTZ1Mtd1pXYlJ6a0lBWTZuZl9EeEZiUTZQSjN3WHBSWDhZWEJFcHhDYTU5dGV0cGxGdVYzTUZtZS1PTDJ4VmhzWVQ5d3hmYU9DR2RWVjdZTURWVEFlSHlUTDgtMmRZdU1JMUdfTm92OXVrRVVYOGU5aElWcmdMWVdLY2pOeHo1c2NfM0NacGJYbjlKTU5R?oc=5",
-   "summary": "Bankruptcy filings jump 12.7% in Hamilton County as more people struggle with debt Chattanooga Times Free Press",
-   "published": "2026-11-27T16:19:05+00:00",
-   "relevance": "high",
-   "topics": [
-    "破产/家庭财务"
-   ]
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html?utm_source=rss&utm_medium=rss&utm_campaign=india-is-on-the-move",
-   "title": "India is on the Move",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html?utm_source=rss&utm_medium=rss&utm_campaign=india-is-on-the-move",
-   "summary": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog. All true. But if you step back one of the greatest stories of the twenty-first century is unfolding: India, like China […] The post India is on the Move appeared first on Marginal REVOLUTION .",
-   "published": "2026-11-27T12:17:03+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated",
-   "title": "The mental illness theory of politics is modestly underrated",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated",
-   "summary": "Using a large national panel dataset, we find that receiving counseling from mental health professionals decreases the likelihood of protesting in subsequent weeks by 34%–39%. Experimental results are broadly consistent with observational findings. In a field experiment, mental health outreach reduces anxiety by an average of 11% (d = 0.41), with mediation analyses showing decreased […] The post The mental illness theory of politics is modestly underrated appeared first on Marginal REVOLUTION .",
-   "published": "2026-11-27T09:01:02+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&utm_medium=rss&utm_campaign=my-podcast-with-hasan",
-   "title": "My podcast with Hasan",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&utm_medium=rss&utm_campaign=my-podcast-with-hasan",
-   "summary": "Excellent questions, mostly fresh material, and interesting throughout. Here is the basic info: Watch on Substack or YouTube Listen on Apple Podcasts or Spotify Read the full transcript on Substack Here is one excerpt: Hazn: I’ve been thinking a lot of how to categorize your thinking. And I think, I naturally think in religious frames of mind. And I’ve been trying to […] The post My podcast with Hasan appeared first on Marginal REVOLUTION .",
-   "published": "2026-11-27T05:58:24+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html?utm_source=rss&utm_medium=rss&utm_campaign=humanfish-predicting-who-actually-wins-a-human-chess-game",
-   "title": "HumanFish — Predicting Who Actually Wins a Human Chess Game",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html?utm_source=rss&utm_medium=rss&utm_campaign=humanfish-predicting-who-actually-wins-a-human-chess-game",
-   "summary": "The eval bar on a chess broadcast answers the wrong question. It tells you what happens if two 3600-Elo engines play perfectly with infinite time. What you actually want to know while watching humans play is: who is going to win from here, how likely is a draw, and why? HumanFish is an open hybrid […] The post HumanFish — Predicting Who Actually Wins a Human Chess Game appeared first on Marginal REVOLUTION .",
-   "published": "2026-11-26T19:29:17+00:00",
-   "relevance": "low",
-   "topics": []
   }
  ],
  "reports": [
+  {
+   "id": "https://www.gao.gov/products/gao-27-108480",
+   "title": "Veterans Community Care Program: Improvements Needed in Monitoring Dental Referrals and Scheduling",
+   "source": "GAO Reports",
+   "category": "",
+   "url": "https://www.gao.gov/products/gao-27-108480",
+   "summary": "What GAO Found Department of Veterans Affairs (VA) policy requires VA health care facilities to monitor providers’ clinical workloads to ensure they can deliver appropriate, high-quality, and timely services. VA monitors the amount of time dental providers spend on certain tasks, but its current method does not include a way to account for the time that dental providers spend reviewing referrals to community care and any requests from community care providers for follow-up care. As a result, VA officials said they are left with inaccurate information on dental providers’ workloads, which is im",
+   "published": "2026-12-07T12:09:58+00:00",
+   "relevance": "low",
+   "topics": []
+  },
   {
    "id": "https://www.gao.gov/products/oig-27-01",
    "title": "Excepted Activities: Opportunities Exist to Improve GAO's Shutdown Planning and Communication for Employees",
@@ -12255,19 +12557,6 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUUt3Q1RxU3RRNU5zWlIwYlY4VlV3MkVSY1RseHlJRERqQ1BoQ3hWVnBVTjlhTHlKcVRzV1BkeGc4NElRSzJsa1VXQ0VOeGZZVmxSTm5hZzVrQ0pCWXFvdmJqeEhzeTAtdGJpbGNQRGY?oc=5",
    "summary": "The American Affordability Tracker Urban Institute",
    "published": "2026-10-26T07:00:00+00:00",
-   "relevance": "medium",
-   "topics": [
-    "城市/区域"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHVhZmlCcHB3QXZlb0ZBSkwxUjhYZFVGYkZMazJldldoaHhfSW90VmlGbkFRcy00ZWZRVThTeEpwbHR4N3hkbS1ObGJtak5uam5WYjRiWXVRekd2OEVsWk5jUmNpcXdLekR6LThTS2dYVVp5NThSay1ONWIzbTZCYWxTUQ?oc=5",
-   "title": "Michael Karpman on the scale of national medical debt - Urban Institute",
-   "source": "Google News: Urban Institute",
-   "category": "",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHVhZmlCcHB3QXZlb0ZBSkwxUjhYZFVGYkZMazJldldoaHhfSW90VmlGbkFRcy00ZWZRVThTeEpwbHR4N3hkbS1ObGJtak5uam5WYjRiWXVRekd2OEVsWk5jUmNpcXdLekR6LThTS2dYVVp5NThSay1ONWIzbTZCYWxTUQ?oc=5",
-   "summary": "Michael Karpman on the scale of national medical debt Urban Institute",
-   "published": "2026-10-23T07:00:00+00:00",
    "relevance": "medium",
    "topics": [
     "城市/区域"
