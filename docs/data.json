@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-18T16:37:38.285320+00:00",
+ "generated_at": "2026-12-19T15:42:42.289670+00:00",
  "papers": [
+  {
+   "id": "10.1016/j.jdeveco.2026.103986",
+   "title": "Bargaining power and joint decision-making in human capital investment",
+   "authors": "Yonas Alem, Simon Schürz",
+   "journal": "Journal of Development Economics",
+   "tier": "Development",
+   "doi": "10.1016/j.jdeveco.2026.103986",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103986",
+   "abstract": "",
+   "published": "2026-12-19T07:16:33Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1016/j.jdeveco.2026.103988",
+   "title": "Economic inclusion, gender gaps, and intra-household outcomes: Experimental evidence from Afghanistan",
+   "authors": "Guadalupe Bedoya, Aidan Coville, Johannes Haushofer, Mohammad Isaqzadeh, Jeremy Shapiro",
+   "journal": "Journal of Development Economics",
+   "tier": "Development",
+   "doi": "10.1016/j.jdeveco.2026.103988",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103988",
+   "abstract": "",
+   "published": "2026-12-18T16:44:39Z",
+   "relevance": "low",
+   "topics": []
+  },
   {
    "id": "10.1016/j.jpubeco.2026.105845",
    "title": "Lost in information: National implementation of global tax agreements",
@@ -106,19 +132,6 @@
    "topics": []
   },
   {
-   "id": "10.1086/745387",
-   "title": "College Application Mistakes and the Design of Information Policies at Scale",
-   "authors": "Tomas Larroucau, Ignacio Rios, Anaïs Fabre, Christopher Neilson",
-   "journal": "Journal of Political Economy",
-   "tier": "Top-5",
-   "doi": "10.1086/745387",
-   "url": "https://doi.org/10.1086/745387",
-   "abstract": "",
-   "published": "2026-12-16T16:35:23Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1086/745388",
    "title": "Breaking the Spiral of Silence",
    "authors": "Yuen Ho, Yihong Huang",
@@ -126,6 +139,19 @@
    "tier": "Top-5",
    "doi": "10.1086/745388",
    "url": "https://doi.org/10.1086/745388",
+   "abstract": "",
+   "published": "2026-12-16T16:35:23Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1086/745387",
+   "title": "College Application Mistakes and the Design of Information Policies at Scale",
+   "authors": "Tomas Larroucau, Ignacio Rios, Anaïs Fabre, Christopher Neilson",
+   "journal": "Journal of Political Economy",
+   "tier": "Top-5",
+   "doi": "10.1086/745387",
+   "url": "https://doi.org/10.1086/745387",
    "abstract": "",
    "published": "2026-12-16T16:35:23Z",
    "relevance": "low",
@@ -173,19 +199,6 @@
    "topics": []
   },
   {
-   "id": "10.1086/745351",
-   "title": "Recent Referees",
-   "authors": "",
-   "journal": "Journal of Political Economy",
-   "tier": "Top-5",
-   "doi": "10.1086/745351",
-   "url": "https://doi.org/10.1086/745351",
-   "abstract": "",
-   "published": "2026-12-15T21:52:12Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1086/745350",
    "title": "Front Matter",
    "authors": "",
@@ -193,6 +206,19 @@
    "tier": "Top-5",
    "doi": "10.1086/745350",
    "url": "https://doi.org/10.1086/745350",
+   "abstract": "",
+   "published": "2026-12-15T21:52:12Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1086/745351",
+   "title": "Recent Referees",
+   "authors": "",
+   "journal": "Journal of Political Economy",
+   "tier": "Top-5",
+   "doi": "10.1086/745351",
+   "url": "https://doi.org/10.1086/745351",
    "abstract": "",
    "published": "2026-12-15T21:52:12Z",
    "relevance": "low",
@@ -376,19 +402,6 @@
    ]
   },
   {
-   "id": "10.1086/744661",
-   "title": "Summaries of Articles",
-   "authors": "",
-   "journal": "National Tax Journal",
-   "tier": "Public",
-   "doi": "10.1086/744661",
-   "url": "https://doi.org/10.1086/744661",
-   "abstract": "",
-   "published": "2026-12-09T17:28:36Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1086/745220",
    "title": "Front Matter",
    "authors": "",
@@ -396,6 +409,19 @@
    "tier": "Public",
    "doi": "10.1086/745220",
    "url": "https://doi.org/10.1086/745220",
+   "abstract": "",
+   "published": "2026-12-09T17:28:36Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1086/744661",
+   "title": "Summaries of Articles",
+   "authors": "",
+   "journal": "National Tax Journal",
+   "tier": "Public",
+   "doi": "10.1086/744661",
+   "url": "https://doi.org/10.1086/744661",
    "abstract": "",
    "published": "2026-12-09T17:28:36Z",
    "relevance": "low",
@@ -649,6 +675,19 @@
    "topics": []
   },
   {
+   "id": "10.1257/aer.20240699",
+   "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+   "authors": "Wanchang Zhang",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20240699",
+   "url": "https://doi.org/10.1257/aer.20240699",
+   "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
    "id": "10.1257/aer.20251956",
    "title": "Predictably Unpredictable Inspections",
    "authors": "Ashvin Gandhi, Andrew Olenski, Maggie Shi",
@@ -690,19 +729,6 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20240699",
-   "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
-   "authors": "Wanchang Zhang",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20240699",
-   "url": "https://doi.org/10.1257/aer.20240699",
-   "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1257/aer.20240168",
    "title": "Investment, Emissions, and Reliability in Electricity Markets",
    "authors": "Jonathan T. Elliott",
@@ -714,21 +740,6 @@
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
-  },
-  {
-   "id": "10.1257/aer.20230586",
-   "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
-   "authors": "Oyebola Okunogbe",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20230586",
-   "url": "https://doi.org/10.1257/aer.20230586",
-   "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "medium",
-   "topics": [
-    "公共经济"
-   ]
   },
   {
    "id": "10.1257/aer.20250446",
@@ -783,6 +794,21 @@
    "topics": []
   },
   {
+   "id": "10.1257/aer.20230586",
+   "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+   "authors": "Oyebola Okunogbe",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20230586",
+   "url": "https://doi.org/10.1257/aer.20230586",
+   "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
+  },
+  {
    "id": "10.1257/aer.20231366",
    "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
    "authors": "Amitabh Chandra, Maurice Dalton, Douglas O. Staiger",
@@ -791,6 +817,19 @@
    "doi": "10.1257/aer.20231366",
    "url": "https://doi.org/10.1257/aer.20231366",
    "abstract": "We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. (JEL C43, G33, I11, I12, I18, L15)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/aer.20250473",
+   "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+   "authors": "Davide Cantoni",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20250473",
+   "url": "https://doi.org/10.1257/aer.20250473",
+   "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
@@ -822,19 +861,6 @@
    "topics": [
     "因果推断方法"
    ]
-  },
-  {
-   "id": "10.1257/aer.20250473",
-   "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
-   "authors": "Davide Cantoni",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20250473",
-   "url": "https://doi.org/10.1257/aer.20250473",
-   "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "low",
-   "topics": []
   },
   {
    "id": "10.1016/j.regsciurbeco.2026.104310",
@@ -1095,7 +1121,7 @@
    "tier": "Top-5",
    "doi": "10.1093/restud/rdag132",
    "url": "https://doi.org/10.1093/restud/rdag132",
-   "abstract": "Abstract Monetary policy is typically understood to affect employment through labor demand, with the role of labor supply receiving less consideration. We estimate the response of labor market flows to high-frequency changes in interest rates around FOMC announcements and Fed Chair speeches, and find that a contractionary monetary policy shock leads to a significant increase in labor supply: workers reduce the rate at which they quit jobs to nonemployment, and non-employed individuals increase their job-seeking behavior. These effects are quantitatively important: holding supply-driven labor market flows constant, the decline in employment from a contractionary monetary policy shock would be twice as large. To interpret our findings, we estimate a heterogeneous agent model with frictional labor markets and an active extensive margin of labor supply. The model rationalizes existing estimates of modest labor supply responses to idiosyncratic transfers with our new evidence of a large labor supply response to an aggregate shock.",
+   "abstract": "Abstract Monetary policy is typically understood to affect employment through labour demand, with the role of labour supply receiving less consideration. We estimate the response of labour market flows to high-frequency changes in interest rates around FOMC announcements and Fed Chair speeches, and find that a contractionary monetary policy shock leads to a significant increase in labour supply: workers reduce the rate at which they quit jobs to nonemployment, and non-employed individuals increase their job-seeking behaviour. These effects are quantitatively important: holding supply-driven labour market flows constant, the decline in employment from a contractionary monetary policy shock would be twice as large. To interpret our findings, we estimate a heterogeneous agent model with frictional labour markets and an active extensive margin of labour supply. The model rationalizes existing estimates of modest labour supply responses to idiosyncratic transfers with our new evidence of a large labour supply response to an aggregate shock.",
    "published": "2026-11-24T13:28:17Z",
    "relevance": "low",
    "topics": []
@@ -1341,83 +1367,14 @@
    ]
   },
   {
-   "id": "10.3982/ecta25748",
-   "title": "Correction to ‘Dynamic Spatial General Equilibrium’ by Benny Kleinman, Ernest Liu, and Stephen Redding",
-   "authors": "Benny Kleinman, Ernest Liu, Stephen J. Redding, Tomohiro Uchiyama",
+   "id": "10.3982/ecta21141",
+   "title": "Intermediate Input Substitutability",
+   "authors": "Alessandra Peter, Cian Ruane",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta25748",
-   "url": "https://doi.org/10.3982/ecta25748",
-   "abstract": "",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "medium",
-   "topics": [
-    "城市/区域"
-   ]
-  },
-  {
-   "id": "10.3982/ecta23194",
-   "title": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
-   "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta23194",
-   "url": "https://doi.org/10.3982/ecta23194",
-   "abstract": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta22958",
-   "title": "From Predictive Algorithms to the Automatic Generation of Anomalies",
-   "authors": "Sendhil Mullainathan, Ashesh Rambachan",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta22958",
-   "url": "https://doi.org/10.3982/ecta22958",
-   "abstract": "How can we extract theoretical insights from machine learning algorithms? We take a familiar lesson: researchers often turn intuition into theoretical insight by constructing “anomalies”—specific examples highlighting hypothesized flaws in a theory, such as the Allais paradox. We develop procedures that replace researchers' intuitions with predictive algorithms: given a predictive algorithm and a theory, our procedures automatically generate anomalies for that theory. We illustrate our procedures by generating anomalies for expected utility theory. Based on a neural network that accurately predicts lottery choices, we recover known anomalies for expected utility theory and discover novel ones. In incentivized experiments, subjects violate expected utility theory on these algorithmically generated anomalies at rates similar to the Allais paradox and common ratio effect.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "high",
-   "topics": [
-    "赌博/博彩"
-   ]
-  },
-  {
-   "id": "10.3982/ecta23921",
-   "title": "Coalitions in Repeated Games",
-   "authors": "S. Nageeb Ali, Ce Liu",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta23921",
-   "url": "https://doi.org/10.3982/ecta23921",
-   "abstract": "This paper proposes a framework and solution concept for repeated coalitional behavior. We model history‐dependent schemes that use continuation promises and punishments to deter coalitions from blocking. We evaluate the effectiveness of these schemes with and without transferable utility, and apply the framework to study the implications of wage transparency in labor markets.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta946bm",
-   "title": "Backmatter of Econometrica Vol. 94 Iss. 6",
-   "authors": "",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta946bm",
-   "url": "https://doi.org/10.3982/ecta946bm",
-   "abstract": "",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta22545",
-   "title": "An Exact t ‐Test",
-   "authors": "Guillaume A. Pouliot",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta22545",
-   "url": "https://doi.org/10.3982/ecta22545",
-   "abstract": "Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.",
+   "doi": "10.3982/ecta21141",
+   "url": "https://doi.org/10.3982/ecta21141",
+   "abstract": "We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
@@ -1462,19 +1419,45 @@
    "topics": []
   },
   {
-   "id": "10.3982/ecta24013",
-   "title": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
-   "authors": "Mark Aguiar, Benjamin Moll, Florian Scheuer",
+   "id": "10.3982/ecta25748",
+   "title": "Correction to ‘Dynamic Spatial General Equilibrium’ by Benny Kleinman, Ernest Liu, and Stephen Redding",
+   "authors": "Benny Kleinman, Ernest Liu, Stephen J. Redding, Tomohiro Uchiyama",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta24013",
-   "url": "https://doi.org/10.3982/ecta24013",
-   "abstract": "Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.",
+   "doi": "10.3982/ecta25748",
+   "url": "https://doi.org/10.3982/ecta25748",
+   "abstract": "",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "medium",
    "topics": [
-    "公共经济"
+    "城市/区域"
    ]
+  },
+  {
+   "id": "10.3982/ecta21760",
+   "title": "Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri",
+   "authors": "Emilia Tjernström, Dalia Ghanem, Aleksandr Michuda, Oscar Barriga-Cabanillas, Travis J. Lybbert, Jeffrey D. Michler",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta21760",
+   "url": "https://doi.org/10.3982/ecta21760",
+   "abstract": "This paper illustrates and addresses weak identification in the correlated random coefficient (CRC) model that Suri (2011) uses to study agricultural technology adoption. Using the publicly available data set, which differs slightly from the version used in Suri (2011), we obtain different point estimates for the paper's main CRC model. To understand why these differences are as large as they are, we recast the CRC model as a more general random coefficient model in which the returns to hybrid adoption are restricted to be linear in comparative advantage. This reveals that the key structural parameter in the CRC model ( ϕ ), which governs the relationship between baseline productivity and the returns to adoption, is prone to a weak‐identification problem. We then propose a procedure to conduct weak‐identification robust inference on ϕ using test inversion. Our weak‐identification robust confidence intervals contain the original Suri (2011) point estimates, which suggests that the difference in results may be attributable to a combination of minor data differences and weak identification.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta22545",
+   "title": "An Exact t ‐Test",
+   "authors": "Guillaume A. Pouliot",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta22545",
+   "url": "https://doi.org/10.3982/ecta22545",
+   "abstract": "Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
   },
   {
    "id": "10.3982/ecta946fm",
@@ -1485,6 +1468,60 @@
    "doi": "10.3982/ecta946fm",
    "url": "https://doi.org/10.3982/ecta946fm",
    "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta22886",
+   "title": "Correction to ‘General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya’ by Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker",
+   "authors": "Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, Michael Walker",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta22886",
+   "url": "https://doi.org/10.3982/ecta22886",
+   "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta946bm",
+   "title": "Backmatter of Econometrica Vol. 94 Iss. 6",
+   "authors": "",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta946bm",
+   "url": "https://doi.org/10.3982/ecta946bm",
+   "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta22958",
+   "title": "From Predictive Algorithms to the Automatic Generation of Anomalies",
+   "authors": "Sendhil Mullainathan, Ashesh Rambachan",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta22958",
+   "url": "https://doi.org/10.3982/ecta22958",
+   "abstract": "How can we extract theoretical insights from machine learning algorithms? We take a familiar lesson: researchers often turn intuition into theoretical insight by constructing “anomalies”—specific examples highlighting hypothesized flaws in a theory, such as the Allais paradox. We develop procedures that replace researchers' intuitions with predictive algorithms: given a predictive algorithm and a theory, our procedures automatically generate anomalies for that theory. We illustrate our procedures by generating anomalies for expected utility theory. Based on a neural network that accurately predicts lottery choices, we recover known anomalies for expected utility theory and discover novel ones. In incentivized experiments, subjects violate expected utility theory on these algorithmically generated anomalies at rates similar to the Allais paradox and common ratio effect.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "high",
+   "topics": [
+    "赌博/博彩"
+   ]
+  },
+  {
+   "id": "10.3982/ecta23921",
+   "title": "Coalitions in Repeated Games",
+   "authors": "S. Nageeb Ali, Ce Liu",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta23921",
+   "url": "https://doi.org/10.3982/ecta23921",
+   "abstract": "This paper proposes a framework and solution concept for repeated coalitional behavior. We model history‐dependent schemes that use continuation promises and punishments to deter coalitions from blocking. We evaluate the effectiveness of these schemes with and without transferable utility, and apply the framework to study the implications of wage transparency in labor markets.",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
@@ -1516,27 +1553,29 @@
    "topics": []
   },
   {
-   "id": "10.3982/ecta21760",
-   "title": "Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri",
-   "authors": "Emilia Tjernström, Dalia Ghanem, Aleksandr Michuda, Oscar Barriga-Cabanillas, Travis J. Lybbert, Jeffrey D. Michler",
+   "id": "10.3982/ecta24013",
+   "title": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
+   "authors": "Mark Aguiar, Benjamin Moll, Florian Scheuer",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta21760",
-   "url": "https://doi.org/10.3982/ecta21760",
-   "abstract": "This paper illustrates and addresses weak identification in the correlated random coefficient (CRC) model that Suri (2011) uses to study agricultural technology adoption. Using the publicly available data set, which differs slightly from the version used in Suri (2011), we obtain different point estimates for the paper's main CRC model. To understand why these differences are as large as they are, we recast the CRC model as a more general random coefficient model in which the returns to hybrid adoption are restricted to be linear in comparative advantage. This reveals that the key structural parameter in the CRC model ( ϕ ), which governs the relationship between baseline productivity and the returns to adoption, is prone to a weak‐identification problem. We then propose a procedure to conduct weak‐identification robust inference on ϕ using test inversion. Our weak‐identification robust confidence intervals contain the original Suri (2011) point estimates, which suggests that the difference in results may be attributable to a combination of minor data differences and weak identification.",
+   "doi": "10.3982/ecta24013",
+   "url": "https://doi.org/10.3982/ecta24013",
+   "abstract": "Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.",
    "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
   },
   {
-   "id": "10.3982/ecta21141",
-   "title": "Intermediate Input Substitutability",
-   "authors": "Alessandra Peter, Cian Ruane",
+   "id": "10.3982/ecta23194",
+   "title": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
+   "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta21141",
-   "url": "https://doi.org/10.3982/ecta21141",
-   "abstract": "We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.",
+   "doi": "10.3982/ecta23194",
+   "url": "https://doi.org/10.3982/ecta23194",
+   "abstract": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
@@ -1555,19 +1594,6 @@
    "topics": [
     "公共经济"
    ]
-  },
-  {
-   "id": "10.3982/ecta22886",
-   "title": "Correction to ‘General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya’ by Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker",
-   "authors": "Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, Michael Walker",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta22886",
-   "url": "https://doi.org/10.3982/ecta22886",
-   "abstract": "",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
   },
   {
    "id": "10.1016/s0094-1190(26)00103-8",
@@ -1748,19 +1774,6 @@
    "topics": []
   },
   {
-   "id": "10.1086/744936",
-   "title": "Noisy Global Value Chains",
-   "authors": "Ha Bui, Zhen Huo, Andrei Levchenko, Nitya Pandalai-Nayar",
-   "journal": "Journal of Political Economy",
-   "tier": "Top-5",
-   "doi": "10.1086/744936",
-   "url": "https://doi.org/10.1086/744936",
-   "abstract": "",
-   "published": "2026-11-13T16:43:11Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1086/744933",
    "title": "The Welfare Effects of Price Shocks and Household Relief Packages: Evidence from an Energy Crisis",
    "authors": "Peter Levell, Martin O'Connell, Kate Smith",
@@ -1768,6 +1781,19 @@
    "tier": "Top-5",
    "doi": "10.1086/744933",
    "url": "https://doi.org/10.1086/744933",
+   "abstract": "",
+   "published": "2026-11-13T16:43:11Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1086/744936",
+   "title": "Noisy Global Value Chains",
+   "authors": "Ha Bui, Zhen Huo, Andrei Levchenko, Nitya Pandalai-Nayar",
+   "journal": "Journal of Political Economy",
+   "tier": "Top-5",
+   "doi": "10.1086/744936",
+   "url": "https://doi.org/10.1086/744936",
    "abstract": "",
    "published": "2026-11-13T16:43:11Z",
    "relevance": "low",
@@ -2840,99 +2866,6 @@
    "url": "https://doi.org/10.1086/744576",
    "abstract": "",
    "published": "2026-10-20T18:09:48Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1093/qje/qjag051",
-   "title": "Optimal Flood Insurance in a Second-Best World: Fiscal Spillovers, Reclassification Risk, and Moral Hazard",
-   "authors": "Jonathan Gruber, Adam Solomon",
-   "journal": "Quarterly Journal of Economics",
-   "tier": "Top-5",
-   "doi": "10.1093/qje/qjag051",
-   "url": "https://doi.org/10.1093/qje/qjag051",
-   "abstract": "Abstract Intensifying climate change makes protection against natural disaster risk – either through ex ante insurance or ex post aid – a first-order public policy issue. Flood risk protection in the U.S. traditionally featured ex post aid through FEMA and heavily subsidized insurance through the National Flood Insurance Program (NFIP). In an effort to correct subsidy-induced overbuilding and under-mitigation in flood-prone areas, the NFIP recently moved to actuarially fair insurance premiums. But this change has two unintended consequences: a fiscal spillover onto FEMA disaster aid as insurance coverage declines in flood-prone areas, and household exposure to uninsurable reclassification risk from uncertain climate projections. We develop a model of optimal flood insurance that incorporates the static and dynamic tradeoffs of subsidizing premiums. We then use a variety of identification strategies and data to estimate the five key parameters needed to implement this model. We find that the fiscal spillover and reclassification risk protection benefits significantly outweigh the moral hazard costs, and that the optimal subsidy to flood insurance is 51%, comparable to the level of subsidization before the recent reform.",
-   "published": "2026-10-20T11:42:12Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1093/qje/qjag052",
-   "title": "How New Products Enter Markets: Social Networks, Consumer Imports, and Retailer Learning",
-   "authors": "David Argente, Esteban Méndez, Diana Van Patten",
-   "journal": "Quarterly Journal of Economics",
-   "tier": "Top-5",
-   "doi": "10.1093/qje/qjag052",
-   "url": "https://doi.org/10.1093/qje/qjag052",
-   "abstract": "Abstract This paper studies how new varieties enter markets and become locally available. We provide causal evidence of demand externalities that operate in two steps. First, information about new varieties diffuses directly through real-world social ties among consumers. Second, early purchases generate an indirect spillover to firms: local retailers learn from “pioneer” consumers which new varieties are most likely to succeed and adjust their product offerings accordingly. We study this process in the context of direct-to-consumer imports. Using customs records on individuals’ purchases matched to population-wide social networks, international migrant links, and retailer catchment areas, we document economically meaningful demand externalities. Product-specific expenditure shocks abroad transmit through migrant networks and shift which varieties consumers purchase. Leveraging these shocks as a plausibly exogenous source of local demand variation, we show strong peer effects: prior purchases by close neighbors, coworkers, or friends increase an individual’s likelihood of purchasing the same variety, especially for premium and visible goods. We leverage this result to identify an indirect spillover from consumers to firms: retailers are more likely to add a variety to their assortment when it becomes popular among consumers in their catchment area. Combining the instrument with linked consumer–retailer data and a self-conducted retailer survey, we show that this response reflects learning about latent demand for varieties not yet stocked locally. Together, social diffusion and retailer learning generate demand multipliers that reshape local product availability and expand access to global variety.",
-   "published": "2026-10-20T11:42:11Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1093/restud/rdag114",
-   "title": "Conversations at Scale: Robust AI-Led Interviews",
-   "authors": "Friedrich Geiecke, Xavier Jaravel",
-   "journal": "Review of Economic Studies",
-   "tier": "Top-5",
-   "doi": "10.1093/restud/rdag114",
-   "url": "https://doi.org/10.1093/restud/rdag114",
-   "abstract": "Abstract The advent of large language models (LLMs) creates new opportunities to conduct qualitative interviews at scale, with thousands of respondents, thereby bridging qualitative and quantitative methods. We develop a simple, versatile approach for researchers to run AI-led qualitative interviews, including voice interviews. We assess its robustness by drawing comparisons to human experts and with several respondent-based quality metrics. The versatility of the approach is illustrated through four broad classes of applications: eliciting key factors in decision making, political views, subjective mental states, and mental models of the effects of public policies. High performance ratings are obtained in all of these domains. Our applications highlight the potential of AI-led interviews as a tool for measurement, hypothesis generation, and discovering mechanisms.",
-   "published": "2026-10-20T11:38:20Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1093/restud/rdag117",
-   "title": "Robust Aggregation of Correlated Information",
-   "authors": "Henrique de Oliveira, Yuhta Ishii, Xiao Lin",
-   "journal": "Review of Economic Studies",
-   "tier": "Top-5",
-   "doi": "10.1093/restud/rdag117",
-   "url": "https://doi.org/10.1093/restud/rdag117",
-   "abstract": "Abstract Decisions are typically made by drawing on multiple sources of information, yet the correlation among these sources is often hard to assess. We study robustly optimal strategies—those that maximize the worst-case payoff guarantee across all correlation structures. With two states and two actions, the robustly optimal strategy is strikingly simple: use only the best information source and ignore the rest. With more actions, a robustly optimal strategy decomposes the problem into local comparisons and assigns each comparison to the source that is best at that comparison. With more states, the same specialization logic survives through a concavification characterization: the decision problem is decomposed into payoff-relevant components, and each component is assigned to its best source. These results offer a new rationale for why ignoring information can be optimal and highlight the benefit of using specialized information sources when correlations are ambiguous.",
-   "published": "2026-10-20T11:37:25Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1093/restud/rdag116",
-   "title": "When Should We (Not) Interpret Linear IV Estimands as LATE?",
-   "authors": "Tymon Słoczyński",
-   "journal": "Review of Economic Studies",
-   "tier": "Top-5",
-   "doi": "10.1093/restud/rdag116",
-   "url": "https://doi.org/10.1093/restud/rdag116",
-   "abstract": "Abstract In this paper, I revisit the interpretation of the linear instrumental variables (IV) estimand as a weighted average of conditional local average treatment effects (LATEs). I focus on a situation in which additional covariates are required for identification while the reduced-form and first-stage regressions may be misspecified due to an implicit homogeneity restriction on the effects of the instrument. I show that the weights on some conditional LATEs are negative and the IV estimand is no longer interpretable as a causal effect under a weaker version of monotonicity, i.e. when there are compliers but no defiers at some covariate values and defiers but no compliers elsewhere. The problem of negative weights disappears in the interacted specification of Angrist and Imbens (“Two-Stage Least Squares Estimation of Average Causal Effects in Models with Variable Treatment Intensity”, Journal of the American Statistical Association, 90 (1995), 431–442), which avoids misspecification and seems to be underused in applied work. I illustrate my findings in an application to the causal effects of pretrial detention on case outcomes. In this setting, I reject the stronger version of monotonicity, demonstrate that the interacted instruments are sufficiently strong for consistent estimation using the jackknife methodology, and present several estimates that are economically and statistically different, depending on whether the interacted instruments are used.",
-   "published": "2026-10-20T11:37:22Z",
-   "relevance": "medium",
-   "topics": [
-    "因果推断方法"
-   ]
-  },
-  {
-   "id": "10.1093/restud/rdag118",
-   "title": "A Model of Enclosures: Coordination, Conflict, and Efficiency in the Transformation of Land Property Rights",
-   "authors": "Matthew J Baker, Jonathan Conning",
-   "journal": "Review of Economic Studies",
-   "tier": "Top-5",
-   "doi": "10.1093/restud/rdag118",
-   "url": "https://doi.org/10.1093/restud/rdag118",
-   "abstract": "Abstract Economists and historians have long debated how open-access areas, frontier regions, and customary landholding regimes transformed into private property. This paper analyses decentralized enclosure processes using the theory of aggregative games, examining how population density, enclosure costs, potential productivity gains, and local governance capacity, including the power to demand compensation, jointly determine the mix of property regimes. Depending on these fundamentals, private decisions to enclose may be strategic complements or substitutes. Strategic complements generate tipping points and socially destructive property races, whereas strategic substitutes produce smoother transitions and may leave enclosure below the social optimum. While policies to strengthen customary governance or compensate displaced stakeholders can realign incentives, addressing one distortion while neglecting others can worsen welfare.",
-   "published": "2026-10-20T11:37:20Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1016/j.regsciurbeco.2026.104293",
-   "title": "Institutions and social attitudes: The origin and impact of state ownership preferences in China",
-   "authors": "Pengfei Li, Ming Lu",
-   "journal": "Regional Science and Urban Economics",
-   "tier": "Urban",
-   "doi": "10.1016/j.regsciurbeco.2026.104293",
-   "url": "https://doi.org/10.1016/j.regsciurbeco.2026.104293",
-   "abstract": "",
-   "published": "2026-10-20T07:22:30Z",
    "relevance": "low",
    "topics": []
   }
@@ -11372,6 +11305,63 @@
  ],
  "news": [
   {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
+   "title": "The Great Recession and fertility",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
+   "summary": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates […] The post The Great Recession and fertility appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-19T07:40:01+00:00",
+   "relevance": "medium",
+   "topics": [
+    "城市/区域"
+   ]
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
+   "title": "One big reason why crime rates are falling",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
+   "summary": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting technology, the size of police departments, the end of lead pollution or the rise of abortion. It’s not really about anything we’ve […] The post One big reason why crime rates are falling appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-19T05:41:17+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
+   "title": "John Burn-Murdoch on improvements in teen mental health",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
+   "summary": "I have given much weight to the social media thesis in the past. So I reached out to its chief proponent, Jonathan Haidt, author of The Anxious Generation, for his thoughts on the data I have collated. “This is exactly the kind of news we’ve been hoping for,” he told me. “But we shouldn’t mistake […] The post John Burn-Murdoch on improvements in teen mental health appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-18T22:55:24+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
+   "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
+   "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue that tort law offers a flexible and efficient means of incentivizing firms to prevent a wide range […] The post The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-18T19:29:59+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
+   "title": "Friday assorted links",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
+   "summary": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and counting) have left for the AI labs. 6. Atalanta AI and art podcast. The post Friday assorted links appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-18T16:48:02+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
    "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox",
    "title": "The Prediction Market Paradox",
    "source": "Marginal Revolution",
@@ -11381,6 +11371,19 @@
    "published": "2026-12-18T12:16:50+00:00",
    "relevance": "low",
    "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oN3dkeEVxTFhpd2RTOFlOdk80TE5Zai1oendJTXE2c3dMbS1PWmFkckg4bTJ0Z0VEbDcyT3gwWFdBMGVtaVVkSWg1c2JrWU92MXhFb1E5MXIyUlQ5dlJlaVRmUi1MOUZRaEZlVGZ5ZWlQMWM?oc=5",
+   "title": "Zambia citizens petition government to review casino and bonanza betting rules - Focus Gaming News",
+   "source": "Google News: 赌博监管",
+   "category": "gambling",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oN3dkeEVxTFhpd2RTOFlOdk80TE5Zai1oendJTXE2c3dMbS1PWmFkckg4bTJ0Z0VEbDcyT3gwWFdBMGVtaVVkSWg1c2JrWU92MXhFb1E5MXIyUlQ5dlJlaVRmUi1MOUZRaEZlVGZ5ZWlQMWM?oc=5",
+   "summary": "Zambia citizens petition government to review casino and bonanza betting rules Focus Gaming News",
+   "published": "2026-12-18T11:30:49+00:00",
+   "relevance": "high",
+   "topics": [
+    "赌博/博彩"
+   ]
   },
   {
    "id": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
@@ -11680,11 +11683,11 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOampnSnNQSzNQM0dmNG95bVlqY3c3eEliLUNLZjQ5Q0oydDhzR09EUHFhMHpfU0FLc0wwdnVxbFVLSkpyNHRnUVhWVTk5cTMxb1JlU29QZWlLN0IxR2hDMXBMLTdiSVVicGtkUjYxaHJDSTNjcExfWkJsZFV1V0FSV1VLMkZ3ak1LTjZXY1kwLVlBaHR0Mmw1QTdWRGl1X3pXd1V5dl9Cb01lTW9ZQldPWkFsaUhtQlI2?oc=5",
-   "title": "Pro Sports Betting Rules Have a Glaring Flaw - Bloomberg.com",
+   "title": "Pro Sports Betting Rules Have a Glaring Flaw - Bloomberg",
    "source": "Google News: 赌博监管",
    "category": "gambling",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOampnSnNQSzNQM0dmNG95bVlqY3c3eEliLUNLZjQ5Q0oydDhzR09EUHFhMHpfU0FLc0wwdnVxbFVLSkpyNHRnUVhWVTk5cTMxb1JlU29QZWlLN0IxR2hDMXBMLTdiSVVicGtkUjYxaHJDSTNjcExfWkJsZFV1V0FSV1VLMkZ3ak1LTjZXY1kwLVlBaHR0Mmw1QTdWRGl1X3pXd1V5dl9Cb01lTW9ZQldPWkFsaUhtQlI2?oc=5",
-   "summary": "Pro Sports Betting Rules Have a Glaring Flaw Bloomberg.com",
+   "summary": "Pro Sports Betting Rules Have a Glaring Flaw Bloomberg",
    "published": "2026-12-11T12:30:00+00:00",
    "relevance": "high",
    "topics": [
@@ -12217,7 +12220,7 @@
    "category": "",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1FPN2hCT3NYUFJZQTJsNVIyNE0xeTFGX3FjbGUxQWNEcE10QzJLcllkT08ySkh3aGRORmQzbzFoQU9sZXdpY2Z4U1ZST3RFWHh4MlhXTU80R3hzbGJBQVYtam5XQzhhLVFuWmQybVBrbThHUnZWSGgyVFhVVnhCSUVYZ2NMSFZ3ejRfLU1yNFd2WG4yM2x4QWN6NHhJaVdiNlhzUG8zQ0NBRFQya1ZWMlF5TWpSZXlmU3c?oc=5",
    "summary": "Strict liability and mandatory insurance for AI developers could improve AI safety Brookings",
-   "published": "2026-12-09T20:21:37+00:00",
+   "published": "2026-12-09T08:00:00+00:00",
    "relevance": "low",
    "topics": []
   },
@@ -12406,7 +12409,7 @@
    "category": "",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWkdERTgtaWh6NzlZWE5ZWGZtd0FpZWNNMVI1WGthM3pLWEtSclJMd1dlRnJLNGRtbE5id01HZjR2cEhrdWtQUmVta1N5Y2FhUWdxd1cxN3VzZjIwaFdYY3NOSkt1aW1Cc2I5OUtpMVNnVVNSZUZoOEtjSUgySko4b0o4M2tWZWR1U0dxYzJGQXg5YU9QbmxEXzA0eDdRalRveDlpVi1R?oc=5",
    "summary": "Federal Policymakers Can Defuse the Student Loan Forgiveness “Tax Bomb” For Good Urban Institute",
-   "published": "2026-11-30T12:00:00+00:00",
+   "published": "2026-11-30T08:00:00+00:00",
    "relevance": "medium",
    "topics": [
     "城市/区域"
