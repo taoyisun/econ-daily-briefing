@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-26T16:46:55.989375+00:00",
+ "generated_at": "2026-12-27T17:16:54.835906+00:00",
  "papers": [
+  {
+   "id": "10.1016/j.jdeveco.2026.103998",
+   "title": "Scaling up financial education: A saturation experiment with micro-entrepreneurs",
+   "authors": "Jana S. Hamdan, Tim Kaiser, Lukas Menkhoff, Yuanwei Xu",
+   "journal": "Journal of Development Economics",
+   "tier": "Development",
+   "doi": "10.1016/j.jdeveco.2026.103998",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103998",
+   "abstract": "",
+   "published": "2026-12-26T23:11:37Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1016/j.jdeveco.2026.103993",
+   "title": "Short-term cash, long-term gains: Evidence from the Venezuelan migration crisis in Colombia",
+   "authors": "Pablo A. Celhay, Sebastian Martinez, Natalia Agudelo, Pedro Held",
+   "journal": "Journal of Development Economics",
+   "tier": "Development",
+   "doi": "10.1016/j.jdeveco.2026.103993",
+   "url": "https://doi.org/10.1016/j.jdeveco.2026.103993",
+   "abstract": "",
+   "published": "2026-12-26T16:56:10Z",
+   "relevance": "low",
+   "topics": []
+  },
   {
    "id": "10.1016/j.jdeveco.2026.103995",
    "title": "Women leaders in community-driven development: Experimental evidence from Pakistan",
@@ -357,13 +383,13 @@
    "topics": []
   },
   {
-   "id": "10.1086/745386",
-   "title": "Pocketbook Politics: The Impact of Wealth on Political Preferences and Participation",
-   "authors": "Anton Brännlund, David Cesarini, Karl-Oskar Lindgren, Erik Lindqvist, Sven Oskarsson, Robert Östling",
+   "id": "10.1086/745388",
+   "title": "Breaking the Spiral of Silence",
+   "authors": "Yuen Ho, Yihong Huang",
    "journal": "Journal of Political Economy",
    "tier": "Top-5",
-   "doi": "10.1086/745386",
-   "url": "https://doi.org/10.1086/745386",
+   "doi": "10.1086/745388",
+   "url": "https://doi.org/10.1086/745388",
    "abstract": "",
    "published": "2026-12-16T16:35:23Z",
    "relevance": "low",
@@ -383,13 +409,13 @@
    "topics": []
   },
   {
-   "id": "10.1086/745388",
-   "title": "Breaking the Spiral of Silence",
-   "authors": "Yuen Ho, Yihong Huang",
+   "id": "10.1086/745386",
+   "title": "Pocketbook Politics: The Impact of Wealth on Political Preferences and Participation",
+   "authors": "Anton Brännlund, David Cesarini, Karl-Oskar Lindgren, Erik Lindqvist, Sven Oskarsson, Robert Östling",
    "journal": "Journal of Political Economy",
    "tier": "Top-5",
-   "doi": "10.1086/745388",
-   "url": "https://doi.org/10.1086/745388",
+   "doi": "10.1086/745386",
+   "url": "https://doi.org/10.1086/745386",
    "abstract": "",
    "published": "2026-12-16T16:35:23Z",
    "relevance": "low",
@@ -412,7 +438,7 @@
   },
   {
    "id": "10.1016/j.jdeveco.2026.103990",
-   "title": "Finance, technology and labor markets: institutional transformation and innovation in economic development",
+   "title": "Finance, technology and labor markets: institutional transformation and innovation for economic development",
    "authors": "Shrabani Saha, Kaushik Basu, Kunal Sen, Sushanta Mallick, Siddhartha Bandyopadhyay",
    "journal": "Journal of Development Economics",
    "tier": "Development",
@@ -420,19 +446,6 @@
    "url": "https://doi.org/10.1016/j.jdeveco.2026.103990",
    "abstract": "",
    "published": "2026-12-16T02:56:09Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1086/745350",
-   "title": "Front Matter",
-   "authors": "",
-   "journal": "Journal of Political Economy",
-   "tier": "Top-5",
-   "doi": "10.1086/745350",
-   "url": "https://doi.org/10.1086/745350",
-   "abstract": "",
-   "published": "2026-12-15T21:52:12Z",
    "relevance": "low",
    "topics": []
   },
@@ -457,6 +470,19 @@
    "tier": "Top-5",
    "doi": "10.1086/745351",
    "url": "https://doi.org/10.1086/745351",
+   "abstract": "",
+   "published": "2026-12-15T21:52:12Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1086/745350",
+   "title": "Front Matter",
+   "authors": "",
+   "journal": "Journal of Political Economy",
+   "tier": "Top-5",
+   "doi": "10.1086/745350",
+   "url": "https://doi.org/10.1086/745350",
    "abstract": "",
    "published": "2026-12-15T21:52:12Z",
    "relevance": "low",
@@ -692,19 +718,6 @@
    "topics": []
   },
   {
-   "id": "10.1016/j.jpubeco.2026.105836",
-   "title": "Extreme temperatures, health and retirement",
-   "authors": "Andrea Albanese, Olivier Deschenes, Christina Gathmann, Adrián Nieto",
-   "journal": "Journal of Public Economics",
-   "tier": "Public",
-   "doi": "10.1016/j.jpubeco.2026.105836",
-   "url": "https://doi.org/10.1016/j.jpubeco.2026.105836",
-   "abstract": "",
-   "published": "2026-12-08T23:16:52Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1016/j.jpubeco.2026.105835",
    "title": "Population dynamics of conspiracy thinking",
    "authors": "R. Emre Aytimur, Daiki Kishishita",
@@ -712,6 +725,19 @@
    "tier": "Public",
    "doi": "10.1016/j.jpubeco.2026.105835",
    "url": "https://doi.org/10.1016/j.jpubeco.2026.105835",
+   "abstract": "",
+   "published": "2026-12-08T23:16:52Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1016/j.jpubeco.2026.105836",
+   "title": "Extreme temperatures, health and retirement",
+   "authors": "Andrea Albanese, Olivier Deschenes, Christina Gathmann, Adrián Nieto",
+   "journal": "Journal of Public Economics",
+   "tier": "Public",
+   "doi": "10.1016/j.jpubeco.2026.105836",
+   "url": "https://doi.org/10.1016/j.jpubeco.2026.105836",
    "abstract": "",
    "published": "2026-12-08T23:16:52Z",
    "relevance": "low",
@@ -887,19 +913,6 @@
    "topics": []
   },
   {
-   "id": "10.1086/745133",
-   "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
-   "authors": "Tobias Broer, Alexandre N Kohlhas, Kurt Mitman, Kathrin Schlafmann",
-   "journal": "Journal of Political Economy",
-   "tier": "Top-5",
-   "doi": "10.1086/745133",
-   "url": "https://doi.org/10.1086/745133",
-   "abstract": "",
-   "published": "2026-12-01T18:24:01Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1086/744712",
    "title": "The Impact of Female Teachers on Female Students’ Lifetime Well-Being",
    "authors": "David Card, Ciprian Domnisoru, Seth Sanders, Lowell Taylor, Victoria Udalova",
@@ -913,40 +926,42 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20250473",
-   "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
-   "authors": "Davide Cantoni",
-   "journal": "American Economic Review",
+   "id": "10.1086/745133",
+   "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
+   "authors": "Tobias Broer, Alexandre N Kohlhas, Kurt Mitman, Kathrin Schlafmann",
+   "journal": "Journal of Political Economy",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20250473",
-   "url": "https://doi.org/10.1257/aer.20250473",
-   "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
-   "published": "2026-12-01T14:16:02Z",
+   "doi": "10.1086/745133",
+   "url": "https://doi.org/10.1086/745133",
+   "abstract": "",
+   "published": "2026-12-01T18:24:01Z",
    "relevance": "low",
    "topics": []
   },
   {
-   "id": "10.1257/aer.2026notice",
-   "title": "Retraction of “The Long-Term Effects of Management and Technology Transfers”",
+   "id": "10.1257/aer.20241072",
+   "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+   "authors": "Victor Almeida, Carlos Esquivel, Timothy J. Kehoe, Juan Pablo Nicolini",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20241072",
+   "url": "https://doi.org/10.1257/aer.20241072",
+   "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "high",
+   "topics": [
+    "破产/家庭财务"
+   ]
+  },
+  {
+   "id": "10.1257/aer.116.12.i",
+   "title": "Front Matter",
    "authors": "",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.2026notice",
-   "url": "https://doi.org/10.1257/aer.2026notice",
+   "doi": "10.1257/aer.116.12.i",
+   "url": "https://doi.org/10.1257/aer.116.12.i",
    "abstract": "",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1257/aer.20240338",
-   "title": "Optimal Monetary Policy during a Cost of Living Crisis",
-   "authors": "Alan Olivi, Vincent Sterk, Dajana Xhani",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20240338",
-   "url": "https://doi.org/10.1257/aer.20240338",
-   "abstract": "How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
@@ -978,14 +993,57 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20240168",
-   "title": "Investment, Emissions, and Reliability in Electricity Markets",
-   "authors": "Jonathan T. Elliott",
+   "id": "10.1257/aer.20240137",
+   "title": "Difference-in-Differences with a Continuous Treatment",
+   "authors": "Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant’Anna",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20240168",
-   "url": "https://doi.org/10.1257/aer.20240168",
-   "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
+   "doi": "10.1257/aer.20240137",
+   "url": "https://doi.org/10.1257/aer.20240137",
+   "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "medium",
+   "topics": [
+    "因果推断方法"
+   ]
+  },
+  {
+   "id": "10.1257/aer.20240699",
+   "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+   "authors": "Wanchang Zhang",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20240699",
+   "url": "https://doi.org/10.1257/aer.20240699",
+   "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1257/aer.20230586",
+   "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+   "authors": "Oyebola Okunogbe",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20230586",
+   "url": "https://doi.org/10.1257/aer.20230586",
+   "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+   "published": "2026-12-01T14:16:02Z",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
+  },
+  {
+   "id": "10.1257/aer.20240338",
+   "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+   "authors": "Alan Olivi, Vincent Sterk, Dajana Xhani",
+   "journal": "American Economic Review",
+   "tier": "Top-5",
+   "doi": "10.1257/aer.20240338",
+   "url": "https://doi.org/10.1257/aer.20240338",
+   "abstract": "How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
@@ -1030,72 +1088,40 @@
    "topics": []
   },
   {
-   "id": "10.1257/aer.20241072",
-   "title": "Default and Interest Rate Shocks: Renegotiation Matters",
-   "authors": "Victor Almeida, Carlos Esquivel, Timothy J. Kehoe, Juan Pablo Nicolini",
+   "id": "10.1257/aer.20240168",
+   "title": "Investment, Emissions, and Reliability in Electricity Markets",
+   "authors": "Jonathan T. Elliott",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20241072",
-   "url": "https://doi.org/10.1257/aer.20241072",
-   "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "high",
-   "topics": [
-    "破产/家庭财务"
-   ]
-  },
-  {
-   "id": "10.1257/aer.116.12.i",
-   "title": "Front Matter",
-   "authors": "",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.116.12.i",
-   "url": "https://doi.org/10.1257/aer.116.12.i",
-   "abstract": "",
+   "doi": "10.1257/aer.20240168",
+   "url": "https://doi.org/10.1257/aer.20240168",
+   "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
   },
   {
-   "id": "10.1257/aer.20230586",
-   "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
-   "authors": "Oyebola Okunogbe",
+   "id": "10.1257/aer.20250473",
+   "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+   "authors": "Davide Cantoni",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20230586",
-   "url": "https://doi.org/10.1257/aer.20230586",
-   "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+   "doi": "10.1257/aer.20250473",
+   "url": "https://doi.org/10.1257/aer.20250473",
+   "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
    "published": "2026-12-01T14:16:02Z",
-   "relevance": "medium",
-   "topics": [
-    "公共经济"
-   ]
+   "relevance": "low",
+   "topics": []
   },
   {
-   "id": "10.1257/aer.20240137",
-   "title": "Difference-in-Differences with a Continuous Treatment",
-   "authors": "Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant’Anna",
+   "id": "10.1257/aer.2026notice",
+   "title": "Retraction of “The Long-Term Effects of Management and Technology Transfers”",
+   "authors": "",
    "journal": "American Economic Review",
    "tier": "Top-5",
-   "doi": "10.1257/aer.20240137",
-   "url": "https://doi.org/10.1257/aer.20240137",
-   "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
-   "published": "2026-12-01T14:16:02Z",
-   "relevance": "medium",
-   "topics": [
-    "因果推断方法"
-   ]
-  },
-  {
-   "id": "10.1257/aer.20240699",
-   "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
-   "authors": "Wanchang Zhang",
-   "journal": "American Economic Review",
-   "tier": "Top-5",
-   "doi": "10.1257/aer.20240699",
-   "url": "https://doi.org/10.1257/aer.20240699",
-   "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
+   "doi": "10.1257/aer.2026notice",
+   "url": "https://doi.org/10.1257/aer.2026notice",
+   "abstract": "",
    "published": "2026-12-01T14:16:02Z",
    "relevance": "low",
    "topics": []
@@ -1551,19 +1577,6 @@
    "topics": []
   },
   {
-   "id": "10.1086/745090",
-   "title": "Unemployment Benefits and Unemployment in the Great Recession: The Role of Equilibrium Effects",
-   "authors": "Marcus Hagedorn, Fatih Karahan, Iourii Manovskii, Kurt Mitman",
-   "journal": "Journal of Political Economy",
-   "tier": "Top-5",
-   "doi": "10.1086/745090",
-   "url": "https://doi.org/10.1086/745090",
-   "abstract": "",
-   "published": "2026-11-19T17:52:48Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
    "id": "10.1086/745092",
    "title": "Intermediate Input Prices and the Labor Share",
    "authors": "Juanma Castro-Vincenzi, Benny Kleinman",
@@ -1571,6 +1584,19 @@
    "tier": "Top-5",
    "doi": "10.1086/745092",
    "url": "https://doi.org/10.1086/745092",
+   "abstract": "",
+   "published": "2026-11-19T17:52:48Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.1086/745090",
+   "title": "Unemployment Benefits and Unemployment in the Great Recession: The Role of Equilibrium Effects",
+   "authors": "Marcus Hagedorn, Fatih Karahan, Iourii Manovskii, Kurt Mitman",
+   "journal": "Journal of Political Economy",
+   "tier": "Top-5",
+   "doi": "10.1086/745090",
+   "url": "https://doi.org/10.1086/745090",
    "abstract": "",
    "published": "2026-11-19T17:52:48Z",
    "relevance": "low",
@@ -1605,14 +1631,68 @@
    ]
   },
   {
-   "id": "10.3982/ecta23194",
-   "title": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
-   "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
+   "id": "10.3982/ecta25748",
+   "title": "Correction to ‘Dynamic Spatial General Equilibrium’ by Benny Kleinman, Ernest Liu, and Stephen Redding",
+   "authors": "Benny Kleinman, Ernest Liu, Stephen J. Redding, Tomohiro Uchiyama",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta23194",
-   "url": "https://doi.org/10.3982/ecta23194",
-   "abstract": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
+   "doi": "10.3982/ecta25748",
+   "url": "https://doi.org/10.3982/ecta25748",
+   "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "medium",
+   "topics": [
+    "城市/区域"
+   ]
+  },
+  {
+   "id": "10.3982/ecta21141",
+   "title": "Intermediate Input Substitutability",
+   "authors": "Alessandra Peter, Cian Ruane",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta21141",
+   "url": "https://doi.org/10.3982/ecta21141",
+   "abstract": "We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta946fm",
+   "title": "Frontmatter of Econometrica 94 Iss. 6",
+   "authors": "",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta946fm",
+   "url": "https://doi.org/10.3982/ecta946fm",
+   "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta946bm",
+   "title": "Backmatter of Econometrica Vol. 94 Iss. 6",
+   "authors": "",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta946bm",
+   "url": "https://doi.org/10.3982/ecta946bm",
+   "abstract": "",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "10.3982/ecta22886",
+   "title": "Correction to ‘General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya’ by Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker",
+   "authors": "Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, Michael Walker",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta22886",
+   "url": "https://doi.org/10.3982/ecta22886",
+   "abstract": "",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
@@ -1657,34 +1737,6 @@
    "topics": []
   },
   {
-   "id": "10.3982/ecta946fm",
-   "title": "Frontmatter of Econometrica 94 Iss. 6",
-   "authors": "",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta946fm",
-   "url": "https://doi.org/10.3982/ecta946fm",
-   "abstract": "",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta24250",
-   "title": "Optimal Formula Instruments",
-   "authors": "Kirill Borusyak, Peter Hull",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta24250",
-   "url": "https://doi.org/10.3982/ecta24250",
-   "abstract": "When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "medium",
-   "topics": [
-    "公共经济"
-   ]
-  },
-  {
    "id": "10.3982/ecta22545",
    "title": "An Exact t ‐Test",
    "authors": "Guillaume A. Pouliot",
@@ -1693,34 +1745,6 @@
    "doi": "10.3982/ecta22545",
    "url": "https://doi.org/10.3982/ecta22545",
    "abstract": "Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta24013",
-   "title": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
-   "authors": "Mark Aguiar, Benjamin Moll, Florian Scheuer",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta24013",
-   "url": "https://doi.org/10.3982/ecta24013",
-   "abstract": "Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "medium",
-   "topics": [
-    "公共经济"
-   ]
-  },
-  {
-   "id": "10.3982/ecta946bm",
-   "title": "Backmatter of Econometrica Vol. 94 Iss. 6",
-   "authors": "",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta946bm",
-   "url": "https://doi.org/10.3982/ecta946bm",
-   "abstract": "",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
@@ -1754,32 +1778,47 @@
    "topics": []
   },
   {
-   "id": "10.3982/ecta25748",
-   "title": "Correction to ‘Dynamic Spatial General Equilibrium’ by Benny Kleinman, Ernest Liu, and Stephen Redding",
-   "authors": "Benny Kleinman, Ernest Liu, Stephen J. Redding, Tomohiro Uchiyama",
+   "id": "10.3982/ecta23194",
+   "title": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
+   "authors": "Joachim Hubmer, Elin Halvorsen, Sergio Salgado, Serdar Ozkan",
    "journal": "Econometrica",
    "tier": "Top-5",
-   "doi": "10.3982/ecta25748",
-   "url": "https://doi.org/10.3982/ecta25748",
-   "abstract": "",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "medium",
-   "topics": [
-    "城市/区域"
-   ]
-  },
-  {
-   "id": "10.3982/ecta22886",
-   "title": "Correction to ‘General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya’ by Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker",
-   "authors": "Dennis Egger, Johannes Haushofer, Edward Miguel, Paul Niehaus, Michael Walker",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta22886",
-   "url": "https://doi.org/10.3982/ecta22886",
-   "abstract": "",
+   "doi": "10.3982/ecta23194",
+   "url": "https://doi.org/10.3982/ecta23194",
+   "abstract": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
+  },
+  {
+   "id": "10.3982/ecta24250",
+   "title": "Optimal Formula Instruments",
+   "authors": "Kirill Borusyak, Peter Hull",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta24250",
+   "url": "https://doi.org/10.3982/ecta24250",
+   "abstract": "When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
+  },
+  {
+   "id": "10.3982/ecta24013",
+   "title": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
+   "authors": "Mark Aguiar, Benjamin Moll, Florian Scheuer",
+   "journal": "Econometrica",
+   "tier": "Top-5",
+   "doi": "10.3982/ecta24013",
+   "url": "https://doi.org/10.3982/ecta24013",
+   "abstract": "Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.",
+   "published": "2026-11-19T06:26:47Z",
+   "relevance": "medium",
+   "topics": [
+    "公共经济"
+   ]
   },
   {
    "id": "10.3982/ecta24769",
@@ -1816,19 +1855,6 @@
    "doi": "10.3982/ecta22276",
    "url": "https://doi.org/10.3982/ecta22276",
    "abstract": "Extreme value processes feature in any economic model in which agents receive a number of draws from some distribution of values and we examine the behavior of the maximum value in the limit as the number of draws becomes large. This paper asks: Do the average outcomes of such processes change when different agents receive a different number of draws? To answer this, we allow the number of draws an agent receives from the underlying distribution of values (e.g., productivities, ideas, or utility shocks) to be given by a search technology , which reflects heterogeneity in the expected number of draws across different types of agents. We derive a new class of extreme value distributions that generalizes the three standard distributions (Fréchet, Gumbel, Weibull) by incorporating heterogeneity across agents. We generalize a result from Gabaix, Laibson, Li, Li, Resnick, and de Vries (2016) regarding extreme value outcomes and consider applications to aggregate productivity, markups, and social networks.",
-   "published": "2026-11-19T06:26:47Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.3982/ecta21141",
-   "title": "Intermediate Input Substitutability",
-   "authors": "Alessandra Peter, Cian Ruane",
-   "journal": "Econometrica",
-   "tier": "Top-5",
-   "doi": "10.3982/ecta21141",
-   "url": "https://doi.org/10.3982/ecta21141",
-   "abstract": "We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.",
    "published": "2026-11-19T06:26:47Z",
    "relevance": "low",
    "topics": []
@@ -2866,19 +2892,6 @@
    "url": "https://doi.org/10.1016/j.jinteco.2026.104347",
    "abstract": "",
    "published": "2026-10-28T19:52:50Z",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "10.1016/j.jpubeco.2026.105808",
-   "title": "Fiscal accountability: Institutional discipline and behavioral frictions",
-   "authors": "Alejandro Saporiti, Yizhi Wang",
-   "journal": "Journal of Public Economics",
-   "tier": "Public",
-   "doi": "10.1016/j.jpubeco.2026.105808",
-   "url": "https://doi.org/10.1016/j.jpubeco.2026.105808",
-   "abstract": "",
-   "published": "2026-10-27T21:27:52Z",
    "relevance": "low",
    "topics": []
   }
@@ -11553,6 +11566,85 @@
  ],
  "news": [
   {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026",
+   "title": "The Top MR Posts of 2026",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026",
+   "summary": "Here are the top MR posts from 2026 as measured by user engagement. One interesting feature of the analytics is that our human readership is up but our AI readership is way up (fyi, user engagement mostly captures human readership): Errors in the research of Emmanuel Saez and Gabriel Zucman — Tyler Cowen India is […] The post The Top MR Posts of 2026 appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-27T12:16:39+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026",
+   "title": "The Top MR Comments of 2026",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026",
+   "summary": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic Loop on sandboxing vs. “no agents” In Obama on agentic AI (Sep 21, 2026), Tyler criticized Barack Obama’s warning against “agentic […] The post The Top MR Comments of 2026 appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-27T12:10:39+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes",
+   "title": "Kauai notes",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes",
+   "summary": "It is really very nice here. It is what Hawaii is supposed to be. Those are my Kauai notes. Here are my earlier Honolulu notes. The post Kauai notes appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-27T08:08:10+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
+   "title": "It is the humans who need greater alignment",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
+   "summary": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive account of this prehistory, but one very common hypothesis for our dominance is that we did in […] The post It is the humans who need greater alignment appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-27T06:17:20+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1dUeU1oRmpiTzZmbnRJT1dhV1BaMThvX3RPbDlDZ3RKeFFkdGFUamZmSlVNZW1oU3VOa25OWXJJQUZITENmTm1VYU5kTUpKWnpZOWQta0VvQ3QyRjF2UVk4Z001TGJMWm81WTJ1Yk11QXJ6V2w4Y2VGYjA0eV9aRjVOVWd1QmFUbU5qeFpxNmJkdzNDOHEzVzNjZW1Qb0pDV1VyNXhQOThWZw?oc=5",
+   "title": "Sacramento Bankruptcy Filings Rise Sharply in 2026 - Hoodline",
+   "source": "Google News: 破产政策",
+   "category": "bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1dUeU1oRmpiTzZmbnRJT1dhV1BaMThvX3RPbDlDZ3RKeFFkdGFUamZmSlVNZW1oU3VOa25OWXJJQUZITENmTm1VYU5kTUpKWnpZOWQta0VvQ3QyRjF2UVk4Z001TGJMWm81WTJ1Yk11QXJ6V2w4Y2VGYjA0eV9aRjVOVWd1QmFUbU5qeFpxNmJkdzNDOHEzVzNjZW1Qb0pDV1VyNXhQOThWZw?oc=5",
+   "summary": "Sacramento Bankruptcy Filings Rise Sharply in 2026 Hoodline",
+   "published": "2026-12-26T18:43:38+00:00",
+   "relevance": "high",
+   "topics": [
+    "破产/家庭财务"
+   ]
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
+   "title": "Saturday assorted links",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
+   "summary": "1. Joshua Gans and his experience using AI for economic research. 2. Italian town votes rights for bees. 3. Michael Holroyd obituary (NYT). 4. New LeBron profile (New Yorker). 5. George Whitesides, RIP (NYT). 6. Rumors that Joanna Newsom will do a new concept album about the Industrial Revolution? 7. Hail Alexander Kustov! Using AI […] The post Saturday assorted links appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-26T18:25:37+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
+   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
+   "title": "Why Are We Conscious?",
+   "source": "Marginal Revolution",
+   "category": "econ",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
+   "summary": "From the QJE yet!: Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the […] The post Why Are We Conscious? appeared first on Marginal REVOLUTION .",
+   "published": "2026-12-26T17:19:03+00:00",
+   "relevance": "low",
+   "topics": []
+  },
+  {
    "id": "https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais",
    "title": "Hey AIs!",
    "source": "Marginal Revolution",
@@ -11715,7 +11807,7 @@
    "category": "bankruptcy",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Qd3lia3h4UnRoaTY4WExKWS00dDlTSEZDX2tNQlE4UXVJazE5bTh5dE1pLVJQYWpQTWxXX2owdnVNZzFOLTNLczRvdnVsWDR1dlRHUXVkdTdxTDg0MkZTQkd5ekJtZWRHMTB5d1Z1N1VDQdIBckFVX3lxTE5MaFJhWjJsLU9GSEotZWFsODkzbnU0Z0xnWUZiUlBfMlFYc2owUzhxZFUzVXV6alZrZ3U5Wnh0aGhNbFRSN05TRVNJcF9KQTRmeU5adHp2Nk5aN1NrYS03Y29nTE1XbWpobVBwQ1dkcktEdw?oc=5",
    "summary": "Silfab Fort Mill controversy remains through bankruptcy filings and plans to sell Rock Hill Herald",
-   "published": "2026-12-23T20:04:00+00:00",
+   "published": "2026-12-23T22:22:50+00:00",
    "relevance": "high",
    "topics": [
     "破产/家庭财务"
@@ -11941,6 +12033,19 @@
    "published": "2026-12-21T17:11:59+00:00",
    "relevance": "low",
    "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMW9rbVI0M3hwRm1fZXZqWUQ2eXprZ1V0NHBsTHd4bm9sM242V21Ja0J3dzhyXzRWX3ZnMnBxVDBJUkJkc0RFVlBGakRxajRvNFdBYjA3Vkl5NmFDcVcyRTU5ME90NjdweGd6YTdORUpkV2doTWdXV0c0V2Uzbi1fNXpKTlBTT010R3FaRUdUVjNFczB5bG5sY0xDM0YyLURNSGUzV1N1M3gwOF9MVG5YTmVCYzdqNXVHU0RXQTJlNEZQUTlzRFI0VdIBswFBVV95cUxOTnpNakpfTTU0Z1Z6bFpEVU4wOGg1bi1EWm04UXE4Z010ODMxcGJqQWV3QWJsZlZ4QWM2ZDF3a3VkMy1WVkZDT1JNSmhaYkVmVlRPRnZNZkRFR2tZMUE4aW9GSW1sT3Q0V1Q1SVhlaXFOVG5GVmIwa0VzckZXZThjNWdPY1hUVEllODJCWUxmWDBadmFjWlBCT2FsTkxVVmVodXJPQmNvakN6UkFGWTVRSkRSMA?oc=5",
+   "title": "Florida Leads Nation as Small Business Bankruptcy Filings Surge - WIOD",
+   "source": "Google News: 破产政策",
+   "category": "bankruptcy",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMW9rbVI0M3hwRm1fZXZqWUQ2eXprZ1V0NHBsTHd4bm9sM242V21Ja0J3dzhyXzRWX3ZnMnBxVDBJUkJkc0RFVlBGakRxajRvNFdBYjA3Vkl5NmFDcVcyRTU5ME90NjdweGd6YTdORUpkV2doTWdXV0c0V2Uzbi1fNXpKTlBTT010R3FaRUdUVjNFczB5bG5sY0xDM0YyLURNSGUzV1N1M3gwOF9MVG5YTmVCYzdqNXVHU0RXQTJlNEZQUTlzRFI0VdIBswFBVV95cUxOTnpNakpfTTU0Z1Z6bFpEVU4wOGg1bi1EWm04UXE4Z010ODMxcGJqQWV3QWJsZlZ4QWM2ZDF3a3VkMy1WVkZDT1JNSmhaYkVmVlRPRnZNZkRFR2tZMUE4aW9GSW1sT3Q0V1Q1SVhlaXFOVG5GVmIwa0VzckZXZThjNWdPY1hUVEllODJCWUxmWDBadmFjWlBCT2FsTkxVVmVodXJPQmNvakN6UkFGWTVRSkRSMA?oc=5",
+   "summary": "Florida Leads Nation as Small Business Bankruptcy Filings Surge WIOD",
+   "published": "2026-12-21T16:30:00+00:00",
+   "relevance": "high",
+   "topics": [
+    "破产/家庭财务"
+   ]
   },
   {
    "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRVZodmgzMEhkOU1SZ21RQk9XRHMwV1c2dUlwaEtHMVhtODVqSl9rd0hGWHVNakhFMGpscTNSVDV3d2J1R2dOWW1xUGlvMWc5MUE5OGlabzRIOWZjWmV5X3B2NnBZaENjYXUxUHdkRmxfTkFMcHNLR2VDSUQxRWlBMFNYTGQxTk9pZ3RIeGp1clRjbkJMY1pHWm9ybmQ1SjZwY2pGY3o5V056YVoxYXFNVlA1NWotbjNRamhadFZYU3I0UWVJUExDcWR0UEg?oc=5",
@@ -12241,96 +12346,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
    "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth […] The post Who becomes a founder? appeared first on Marginal REVOLUTION .",
    "published": "2026-12-18T05:33:37+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
-   "title": "Thursday assorted links",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
-   "summary": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6. Twenty Christmas songs to listen to. 7. Lean formalizations of economics. And this for econ theory proofs. The post Thursday assorted links appeared first on Marginal REVOLUTION .",
-   "published": "2026-12-17T17:12:12+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNaFY5bElzVk1KRWZydGNpQnBLTjVtVGhhMHVPdzN5UGR6STZuRWNfemM1dVJlQmY3cFV3bUdqRlIzcDFaMUxvTXFKeGFKU2pVWDNxZzVHcVJrT2hxQnJySEowMzBVR0VDSkxVcFdnd0NFTWVBX2ZpSWh1T216RE5aWW1MdVo4dUMzQWFPdUJaU1V1ejUzQ0N4ZFNQQndLLVBDZFBRV0o1TjMyUXF5M3RwYzBxTldTYXFleDI4TjF4Q0M4V0NmVXpMalhpOHdyZVFiZWhncG8tZEt4NFVEOG85cHQ0Z1UtN0tiMFVHbGlaaEQ5TFhqd29BbmR1b1VLRkhXaWdTQjdJSUI5YzloaXkxX1kzbmJ1V3RqdEJtSw?oc=5",
-   "title": "What's Insolvency Got To Do With It Anyway? Assessing \"Bad Faith\" Bankruptcy Filings Following In Re Aearo - Legal 500",
-   "source": "Google News: 破产政策",
-   "category": "bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNaFY5bElzVk1KRWZydGNpQnBLTjVtVGhhMHVPdzN5UGR6STZuRWNfemM1dVJlQmY3cFV3bUdqRlIzcDFaMUxvTXFKeGFKU2pVWDNxZzVHcVJrT2hxQnJySEowMzBVR0VDSkxVcFdnd0NFTWVBX2ZpSWh1T216RE5aWW1MdVo4dUMzQWFPdUJaU1V1ejUzQ0N4ZFNQQndLLVBDZFBRV0o1TjMyUXF5M3RwYzBxTldTYXFleDI4TjF4Q0M4V0NmVXpMalhpOHdyZVFiZWhncG8tZEt4NFVEOG85cHQ0Z1UtN0tiMFVHbGlaaEQ5TFhqd29BbmR1b1VLRkhXaWdTQjdJSUI5YzloaXkxX1kzbmJ1V3RqdEJtSw?oc=5",
-   "summary": "What's Insolvency Got To Do With It Anyway? Assessing \"Bad Faith\" Bankruptcy Filings Following In Re Aearo Legal 500",
-   "published": "2026-12-17T16:37:23+00:00",
-   "relevance": "high",
-   "topics": [
-    "破产/家庭财务"
-   ]
-  },
-  {
-   "id": "https://causalinf.substack.com/p/three-distinctly-different-opposition",
-   "title": "Three Distinctly Different Opposition to AI and the Re-emergence of the Labor Theory of Value in the Age of AI",
-   "source": "Causal Inference (Scott Cunningham)",
-   "category": "newsletter",
-   "url": "https://causalinf.substack.com/p/three-distinctly-different-opposition",
-   "summary": "I had a great time teaching history of economic thought, and was sad that this was the last semester we’d be teaching it at Baylor.",
-   "published": "2026-12-17T14:05:32+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform",
-   "title": "Astra on US Institutions Most In Need of Reform",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform",
-   "summary": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100 years ago? What types of […] The post Astra on US Institutions Most In Need of Reform appeared first on Marginal REVOLUTION .",
-   "published": "2026-12-17T12:18:09+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
-   "title": "That was then, this is now (Cuba fact of the day)",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
-   "summary": "…the Trump administration has made the Cuban government and its people highly dependent on the United States for everything from food to fuel. It has done so by turning the 64-year-old U.S. trade embargo against Cuba on its head. Instead of banning most American commerce with Cuba, President Trump has made the United States its […] The post That was then, this is now (Cuba fact of the day) appeared first on Marginal REVOLUTION .",
-   "published": "2026-12-17T07:53:16+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
-   "title": "My excellent Conversation with Walter Isaacson",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
-   "summary": "Here is the audio, video, and transcript. Here is part of the episode description: Tyler and Walter discuss who he’d trust to write his biography, if his new company Boswell & Co’s use of AI to gather research for people’s memoirs means robots will eventually out-write us too, why American elites have traded wisdom for […] The post My excellent Conversation with Walter Isaacson appeared first on Marginal REVOLUTION .",
-   "published": "2026-12-17T05:26:28+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
-   "title": "AI in science: early insights",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
-   "summary": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode […] The post AI in science: early insights appeared first on Marginal REVOLUTION .",
-   "published": "2026-12-16T19:58:32+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
-   "title": "Wednesday assorted links",
-   "source": "Marginal Revolution",
-   "category": "econ",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
-   "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are […] The post Wednesday assorted links appeared first on Marginal REVOLUTION .",
-   "published": "2026-12-16T16:50:42+00:00",
    "relevance": "low",
    "topics": []
   }
@@ -13520,52 +13535,6 @@
    "published": "2026-11-12T17:41:44+00:00",
    "relevance": "low",
    "topics": []
-  },
-  {
-   "id": "https://www.gao.gov/products/gao-27-108909",
-   "title": "Financial Audit: IRS’s FY 2026 and FY 2025 Financial Statements",
-   "source": "GAO Reports",
-   "category": "",
-   "url": "https://www.gao.gov/products/gao-27-108909",
-   "summary": "What GAO Found In fiscal year 2026, the Internal Revenue Service (IRS) collected more than $5.5 trillion in taxes and paid out about $670 billion in tax refunds, credits, and other payments. Fiscal Year 2026 IRS Collections of Federal Taxes, by Type In GAO’s opinion, IRS’s fiscal years 2026 and 2025 financial statements are fairly presented in all material respects. In addition, in GAO’s opinion, although internal controls could be improved, IRS maintained, in all material respects, effective internal control over financial reporting as of September 30, 2026. GAO’s tests of IRS’s compliance wi",
-   "published": "2026-11-12T15:54:19+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://www.gao.gov/products/gao-27-108796",
-   "title": "K-12 Education: Data Show That Less than Half of Students Were Ready for Kindergarten in Selected States",
-   "source": "GAO Reports",
-   "category": "",
-   "url": "https://www.gao.gov/products/gao-27-108796",
-   "summary": "What GAO Found In general, GAO’s review of 11 studies found that publicly funded preschool programs contribute to children’s readiness for kindergarten in literacy, math, or both. Specifically, 10 studies found positive associations between preschool programs and kindergarten literacy scores, and seven of the studies that assessed math scores also found positive associations with these scores. One study did not find evidence of an effect in either area. These studies also suggest that public preschool programs affect student demographic groups differently. For example, one study found that Eng",
-   "published": "2026-11-12T12:18:17+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://www.gao.gov/products/gao-27-109434",
-   "title": "Preparedness Grants: Improved Transparency and Communication Needed",
-   "source": "GAO Reports",
-   "category": "",
-   "url": "https://www.gao.gov/products/gao-27-109434",
-   "summary": "The Federal Emergency Management Agency (FEMA) preparedness grants help the nation potentially prevent acts of terrorism and other threats and prepare for events like the upcoming Summer Olympic Games in 2028. However, FEMA has not always been transparent in how it administers its grants. The Big Picture In the wake of the terrorist attacks on September 11, 2001, FEMA, within the Department of Homeland Security (DHS), implemented a suite of preparedness grants to address terrorist threats. FEMA has 13 preparedness grants totaling $2.9 billion for fiscal year 2026. The grants are designed to he",
-   "published": "2026-11-12T12:11:04+00:00",
-   "relevance": "low",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3QU5GY3RrLVJJb0JNazZZSXkwb1N6djIyb1cxcEhhWVUwTGxZRDlma2VrRVpUcmNUQkhzT05OTnppYXEzUVg4aktaQ09STlo5NXpiN29OTVU4YlhvbG9lTVpJRkY1dw?oc=5",
-   "title": "Debt in America 2026 - Urban Data Catalog",
-   "source": "Google News: Urban Institute",
-   "category": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3QU5GY3RrLVJJb0JNazZZSXkwb1N6djIyb1cxcEhhWVUwTGxZRDlma2VrRVpUcmNUQkhzT05OTnppYXEzUVg4aktaQ09STlo5NXpiN29OTVU4YlhvbG9lTVpJRkY1dw?oc=5",
-   "summary": "Debt in America 2026 Urban Data Catalog",
-   "published": "2026-11-11T22:54:33+00:00",
-   "relevance": "medium",
-   "topics": [
-    "城市/区域"
-   ]
   }
  ],
  "conferences": [
